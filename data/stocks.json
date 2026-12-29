@@ -1,19 +1,11 @@
 {
-  "last_updated": "2026-12-28T21:01:07Z",
+  "last_updated": "2026-12-29T10:30:08Z",
   "nifty_index": {
-    "value": 25280.4,
-    "change": 0.0,
-    "change_pct": 0.0,
-    "prev_close": 25280.4,
+    "value": 25274.85,
+    "change": -115.8,
+    "change_pct": -0.46,
+    "prev_close": 25390.65,
     "trend": [
-      {
-        "date": "2026-11-12",
-        "close": 25299.35
-      },
-      {
-        "date": "2026-11-13",
-        "close": 25144.3
-      },
       {
         "date": "2026-11-16",
         "close": 25291.1
@@ -125,6 +117,14 @@
       {
         "date": "2026-12-24",
         "close": 25280.4
+      },
+      {
+        "date": "2026-12-28",
+        "close": 25390.65
+      },
+      {
+        "date": "2026-12-29",
+        "close": 25274.85
       }
     ]
   },
@@ -133,16 +133,16 @@
       "symbol": "ADANIENT",
       "name": "Adani Enterprises",
       "sector": "Infrastructure",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 2290.7,
-      "high": 2290.7,
-      "low": 2243.0,
-      "volume": 1297261,
-      "market_cap": 3064151146496,
-      "pe_ratio": 48.25,
-      "pb_ratio": 3.12,
+      "price": 2256.0,
+      "change": -7.5,
+      "change_pct": -0.33,
+      "open": 2263.5,
+      "high": 2275.0,
+      "low": 2237.9,
+      "volume": 1010197,
+      "market_cap": 3053998309376,
+      "pe_ratio": 48.09,
+      "pb_ratio": 3.11,
       "eps": 46.91,
       "dividend_yield": 6.0,
       "roe": 6.44,
@@ -150,26 +150,26 @@
       "week52_high": 3245.0,
       "week52_low": 1753.0,
       "technicals": {
-        "rsi": 39.33,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 24.25,
+        "macd": -102.19,
+        "macd_signal": -102.19,
+        "sma20": 2442.36,
+        "sma50": 2564.34,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2710.94,
+        "bb_middle": 2442.36,
+        "bb_lower": 2173.78
       },
       "risk_metrics": {
-        "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -23.98,
-        "sharpe_ratio": NaN,
-        "support": 2260.0,
-        "resistance": 2639.1,
-        "relative_strength": NaN,
+        "risk_score": 7,
+        "beta": 0.94,
+        "atr": 65.09,
+        "volatility_30d": 20.69,
+        "max_drawdown": -24.11,
+        "sharpe_ratio": -6.99,
+        "support": 2256.0,
+        "resistance": 2618.0,
+        "relative_strength": -15.09,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 2.77,
@@ -178,11 +178,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 2688.0,
-          "volume": 940356
-        },
         {
           "date": "2026-11-16",
           "close": 2659.0,
@@ -325,16 +320,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1297261
+          "close": 2263.5,
+          "volume": 1285002
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2256.0,
+          "volume": 1010197
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (39.33) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (24.25) and price position relative to SMA50 (2564.34). Technical analysis only — verify with fundamentals.",
+        "target_price": 2368.8,
+        "stop_loss": 2143.2,
         "risk": "Medium"
       }
     },
@@ -342,43 +342,43 @@
       "symbol": "ADANIPORTS",
       "name": "Adani Ports",
       "sector": "Infrastructure",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1801.8,
-      "high": 1835.8,
-      "low": 1800.0,
-      "volume": 2755938,
-      "market_cap": 4229608243200,
-      "pe_ratio": 30.64,
-      "pb_ratio": 4.14,
+      "price": 1820.0,
+      "change": -15.8,
+      "change_pct": -0.86,
+      "open": 1826.7,
+      "high": 1831.2,
+      "low": 1815.2,
+      "volume": 1024098,
+      "market_cap": 4193205354496,
+      "pe_ratio": 30.37,
+      "pb_ratio": 4.1,
       "eps": 59.92,
-      "dividend_yield": 42.0,
+      "dividend_yield": 41.0,
       "roe": 15.63,
       "debt_to_equity": 62.66,
       "week52_high": 1979.0,
       "week52_low": 1292.0,
       "technicals": {
-        "rsi": 52.82,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 39.04,
+        "macd": -15.15,
+        "macd_signal": -15.15,
+        "sma20": 1860.54,
+        "sma50": 1856.7,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1941.0,
+        "bb_middle": 1860.54,
+        "bb_lower": 1780.08
       },
       "risk_metrics": {
-        "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 4,
+        "beta": 0.58,
+        "atr": 36.66,
+        "volatility_30d": 14.79,
         "max_drawdown": -7.48,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -2.64,
         "support": 1797.3,
         "resistance": 1922.5,
-        "relative_strength": NaN,
+        "relative_strength": -3.79,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 12.52,
@@ -387,11 +387,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1903.3,
-          "volume": 1937817
-        },
         {
           "date": "2026-11-16",
           "close": 1893.0,
@@ -534,16 +529,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 2755938
+          "close": 1835.8,
+          "volume": 2702365
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1820.0,
+          "volume": 1024098
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (52.82) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (39.04) and price position relative to SMA50 (1856.7). Technical analysis only — verify with fundamentals.",
+        "target_price": 1911.0,
+        "stop_loss": 1729.0,
         "risk": "Medium"
       }
     },
@@ -551,16 +551,16 @@
       "symbol": "APOLLOHOSP",
       "name": "Apollo Hospitals",
       "sector": "Pharma",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 9485.0,
-      "high": 9549.0,
-      "low": 9427.0,
-      "volume": 153790,
-      "market_cap": 1363581730816,
-      "pe_ratio": 60.64,
-      "pb_ratio": 12.86,
+      "price": 9460.0,
+      "change": -23.5,
+      "change_pct": -0.25,
+      "open": 9483.5,
+      "high": 9577.0,
+      "low": 9388.5,
+      "volume": 247040,
+      "market_cap": 1360202825728,
+      "pe_ratio": 60.49,
+      "pb_ratio": 12.82,
       "eps": 156.39,
       "dividend_yield": 21.0,
       "roe": 22.53,
@@ -568,27 +568,27 @@
       "week52_high": 9720.0,
       "week52_low": 6696.5,
       "technicals": {
-        "rsi": 23.78,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 24.92,
+        "macd": 181.29,
+        "macd_signal": 181.29,
+        "sma20": 9422.75,
+        "sma50": 8840.87,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 9720.98,
+        "bb_middle": 9422.75,
+        "bb_lower": 9124.52
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -14.22,
-        "sharpe_ratio": NaN,
-        "support": 9094.0,
+        "beta": 0.47,
+        "atr": 163.14,
+        "volatility_30d": 21.62,
+        "max_drawdown": -12.23,
+        "sharpe_ratio": 2.97,
+        "support": 9108.0,
         "resistance": 9628.0,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "relative_strength": 7.92,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 12.79,
         "ex_dividend_date": "2026-08-14",
@@ -596,11 +596,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 8526.0,
-          "volume": 556204
-        },
         {
           "date": "2026-11-16",
           "close": 8771.0,
@@ -743,16 +738,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 153790
+          "close": 9483.5,
+          "volume": 148430
+        },
+        {
+          "date": "2026-12-29",
+          "close": 9460.0,
+          "volume": 247040
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (23.78) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (24.92) and price position relative to SMA50 (8840.87). Technical analysis only — verify with fundamentals.",
+        "target_price": 9933.0,
+        "stop_loss": 8987.0,
         "risk": "Medium"
       }
     },
@@ -760,16 +760,16 @@
       "symbol": "ASIANPAINT",
       "name": "Asian Paints",
       "sector": "Others",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 2465.0,
-      "high": 2491.2,
-      "low": 2455.4,
-      "volume": 269527,
-      "market_cap": 2374979289088,
-      "pe_ratio": 49.11,
-      "pb_ratio": 10.93,
+      "price": 2450.0,
+      "change": -27.9,
+      "change_pct": -1.13,
+      "open": 2475.0,
+      "high": 2477.8,
+      "low": 2436.8,
+      "volume": 703404,
+      "market_cap": 2348238241792,
+      "pe_ratio": 48.55,
+      "pb_ratio": 10.8,
       "eps": 50.46,
       "dividend_yield": 116.0,
       "roe": 23.02,
@@ -777,26 +777,26 @@
       "week52_high": 2914.5,
       "week52_low": 2115.0,
       "technicals": {
-        "rsi": 37.94,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 37.3,
+        "macd": -11.56,
+        "macd_signal": -11.56,
+        "sma20": 2555.41,
+        "sma50": 2493.75,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2655.21,
+        "bb_middle": 2555.41,
+        "bb_lower": 2455.61
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -6.07,
-        "sharpe_ratio": NaN,
-        "support": 2470.0,
+        "beta": 0.9,
+        "atr": 50.88,
+        "volatility_30d": 20.13,
+        "max_drawdown": -6.8,
+        "sharpe_ratio": -2.32,
+        "support": 2450.0,
         "resistance": 2628.7,
-        "relative_strength": NaN,
+        "relative_strength": -4.71,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 54.5,
@@ -805,11 +805,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 2550.0,
-          "volume": 613905
-        },
         {
           "date": "2026-11-16",
           "close": 2572.9,
@@ -952,16 +947,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
+          "close": 2477.9,
           "volume": 269527
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2450.0,
+          "volume": 703404
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (37.94) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (37.3) and price position relative to SMA50 (2493.75). Technical analysis only — verify with fundamentals.",
+        "target_price": 2572.5,
+        "stop_loss": 2327.5,
         "risk": "Medium"
       }
     },
@@ -969,15 +969,15 @@
       "symbol": "AXISBANK",
       "name": "Axis Bank",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1386.7,
-      "high": 1397.1,
-      "low": 1374.0,
-      "volume": 3138650,
-      "market_cap": 4343963320320,
-      "pe_ratio": 14.55,
+      "price": 1394.9,
+      "change": 0.9,
+      "change_pct": 0.06,
+      "open": 1396.3,
+      "high": 1410.5,
+      "low": 1387.6,
+      "volume": 4638472,
+      "market_cap": 4346767998976,
+      "pe_ratio": 14.56,
       "pb_ratio": 1.88,
       "eps": 95.83,
       "dividend_yield": 7.0,
@@ -986,26 +986,26 @@
       "week52_high": 1481.0,
       "week52_low": 1150.3,
       "technicals": {
-        "rsi": 57.14,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 49.49,
+        "macd": 9.26,
+        "macd_signal": 9.26,
+        "sma20": 1421.58,
+        "sma50": 1349.09,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1471.43,
+        "bb_middle": 1421.58,
+        "bb_lower": 1371.73
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 1.11,
+        "atr": 24.77,
+        "volatility_30d": 26.5,
         "max_drawdown": -6.53,
-        "sharpe_ratio": NaN,
-        "support": 1391.0,
+        "sharpe_ratio": 1.13,
+        "support": 1392.5,
         "resistance": 1467.5,
-        "relative_strength": NaN,
+        "relative_strength": 3.98,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 1.04,
@@ -1014,11 +1014,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1331.0,
-          "volume": 4277775
-        },
         {
           "date": "2026-11-16",
           "close": 1342.4,
@@ -1161,16 +1156,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 3138650
+          "close": 1394.0,
+          "volume": 3007702
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1394.9,
+          "volume": 4638472
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (57.14) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (49.49) and price position relative to SMA50 (1349.09). Technical analysis only — verify with fundamentals.",
+        "target_price": 1464.65,
+        "stop_loss": 1325.15,
         "risk": "Medium"
       }
     },
@@ -1178,43 +1178,43 @@
       "symbol": "BAJAJ-AUTO",
       "name": "Bajaj Auto",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 10401.0,
-      "high": 10419.0,
-      "low": 10309.0,
-      "volume": 209968,
-      "market_cap": 2841471614976,
-      "pe_ratio": 22.06,
-      "pb_ratio": 7.79,
-      "eps": 468.8,
-      "dividend_yield": 144.0,
+      "price": 10437.0,
+      "change": 97.0,
+      "change_pct": 0.94,
+      "open": 10371.0,
+      "high": 10561.0,
+      "low": 10371.0,
+      "volume": 318748,
+      "market_cap": 2868127727616,
+      "pe_ratio": 22.26,
+      "pb_ratio": 7.86,
+      "eps": 468.79,
+      "dividend_yield": 145.0,
       "roe": 35.56,
       "debt_to_equity": 69.65,
       "week52_high": 12470.0,
       "week52_low": 8624.0,
       "technicals": {
-        "rsi": 35.46,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 35.44,
+        "macd": -23.77,
+        "macd_signal": -23.77,
+        "sma20": 10344.6,
+        "sma50": 10479.16,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 10663.83,
+        "bb_middle": 10344.6,
+        "bb_lower": 10025.37
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -12.58,
-        "sharpe_ratio": NaN,
+        "beta": 0.94,
+        "atr": 213.93,
+        "volatility_30d": 23.17,
+        "max_drawdown": -11.38,
+        "sharpe_ratio": -1.2,
         "support": 10027.0,
         "resistance": 10763.0,
-        "relative_strength": NaN,
+        "relative_strength": -2.7,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 32.0,
@@ -1223,11 +1223,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 10850.0,
-          "volume": 256208
-        },
         {
           "date": "2026-11-16",
           "close": 10734.0,
@@ -1370,16 +1365,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 209968
+          "close": 10340.0,
+          "volume": 209970
+        },
+        {
+          "date": "2026-12-29",
+          "close": 10437.0,
+          "volume": 318748
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (35.46) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (35.44) and price position relative to SMA50 (10479.16). Technical analysis only — verify with fundamentals.",
+        "target_price": 10958.85,
+        "stop_loss": 9915.15,
         "risk": "Medium"
       }
     },
@@ -1387,16 +1387,16 @@
       "symbol": "BAJFINANCE",
       "name": "Bajaj Finance",
       "sector": "Financial Services",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1075.9,
-      "high": 1089.9,
-      "low": 1064.1,
-      "volume": 2457393,
-      "market_cap": 6906572701696,
-      "pe_ratio": 31.33,
-      "pb_ratio": 5.5,
+      "price": 1090.3,
+      "change": 0.6,
+      "change_pct": 0.06,
+      "open": 1089.7,
+      "high": 1092.2,
+      "low": 1078.4,
+      "volume": 3002870,
+      "market_cap": 6910376411136,
+      "pe_ratio": 31.35,
+      "pb_ratio": 5.51,
       "eps": 34.78,
       "dividend_yield": 50.0,
       "roe": 19.03,
@@ -1404,26 +1404,26 @@
       "week52_high": 1176.4,
       "week52_low": 787.9,
       "technicals": {
-        "rsi": 42.4,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 38.17,
+        "macd": 6.3,
+        "macd_signal": 6.3,
+        "sma20": 1084.19,
+        "sma50": 1050.2,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1104.34,
+        "bb_middle": 1084.19,
+        "bb_lower": 1064.04
       },
       "risk_metrics": {
-        "risk_score": 7,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -7.41,
-        "sharpe_ratio": NaN,
+        "risk_score": 8,
+        "beta": 1.4,
+        "atr": 25.23,
+        "volatility_30d": 26.48,
+        "max_drawdown": -7.2,
+        "sharpe_ratio": -0.69,
         "support": 1060.5,
         "resistance": 1103.5,
-        "relative_strength": NaN,
+        "relative_strength": -1.71,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 15.53,
@@ -1432,11 +1432,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1117.0,
-          "volume": 11898219
-        },
         {
           "date": "2026-11-16",
           "close": 1110.0,
@@ -1579,16 +1574,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 2457393
+          "close": 1089.7,
+          "volume": 2457340
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1090.3,
+          "volume": 3002870
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (42.4) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (38.17) and price position relative to SMA50 (1050.2). Technical analysis only — verify with fundamentals.",
+        "target_price": 1144.82,
+        "stop_loss": 1035.78,
         "risk": "Medium"
       }
     },
@@ -1596,16 +1596,16 @@
       "symbol": "BAJAJFINSV",
       "name": "Bajaj Finserv",
       "sector": "Financial Services",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1814.9,
-      "high": 1826.1,
-      "low": 1798.1,
-      "volume": 561517,
-      "market_cap": 2920446689280,
-      "pe_ratio": 28.66,
-      "pb_ratio": 3.48,
+      "price": 1813.9,
+      "change": -11.1,
+      "change_pct": -0.61,
+      "open": 1826.9,
+      "high": 1830.0,
+      "low": 1813.9,
+      "volume": 1371560,
+      "market_cap": 2902684073984,
+      "pe_ratio": 28.49,
+      "pb_ratio": 3.46,
       "eps": 63.67,
       "dividend_yield": 7.0,
       "roe": 15.22,
@@ -1613,26 +1613,26 @@
       "week52_high": 2118.5,
       "week52_low": 1597.0,
       "technicals": {
-        "rsi": 39.18,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 39.12,
+        "macd": 0.76,
+        "macd_signal": 0.76,
+        "sma20": 1836.5,
+        "sma50": 1806.52,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1895.07,
+        "bb_middle": 1836.5,
+        "bb_lower": 1777.94
       },
       "risk_metrics": {
         "risk_score": 7,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.13,
+        "atr": 32.61,
+        "volatility_30d": 21.0,
         "max_drawdown": -7.71,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.97,
         "support": 1776.6,
         "resistance": 1899.5,
-        "relative_strength": NaN,
+        "relative_strength": -1.79,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 1.96,
@@ -1641,11 +1641,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1865.0,
-          "volume": 425853
-        },
         {
           "date": "2026-11-16",
           "close": 1848.2,
@@ -1788,16 +1783,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 561517
+          "close": 1825.0,
+          "volume": 541571
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1813.9,
+          "volume": 1371560
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (39.18) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (39.12) and price position relative to SMA50 (1806.52). Technical analysis only — verify with fundamentals.",
+        "target_price": 1904.6,
+        "stop_loss": 1723.2,
         "risk": "Medium"
       }
     },
@@ -1805,43 +1805,43 @@
       "symbol": "BHARTIARTL",
       "name": "Bharti Airtel",
       "sector": "Others",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1937.9,
-      "high": 1959.4,
-      "low": 1931.9,
-      "volume": 3519779,
-      "market_cap": 12144461479936,
-      "pe_ratio": 38.32,
-      "pb_ratio": 7.68,
+      "price": 1954.0,
+      "change": 7.6,
+      "change_pct": 0.39,
+      "open": 1946.0,
+      "high": 1954.0,
+      "low": 1929.0,
+      "volume": 4168023,
+      "market_cap": 12191881232384,
+      "pe_ratio": 38.47,
+      "pb_ratio": 7.71,
       "eps": 50.79,
-      "dividend_yield": 124.0,
+      "dividend_yield": 123.0,
       "roe": 21.39,
       "debt_to_equity": 100.02,
       "week52_high": 2172.9,
       "week52_low": 1726.3,
       "technicals": {
-        "rsi": 64.45,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 66.05,
+        "macd": -20.08,
+        "macd_signal": -20.08,
+        "sma20": 2016.5,
+        "sma50": 2027.9,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2092.94,
+        "bb_middle": 2016.5,
+        "bb_lower": 1940.06
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.0,
+        "atr": 40.01,
+        "volatility_30d": 21.16,
         "max_drawdown": -10.26,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -4.4,
         "support": 1940.0,
-        "resistance": 2146.3,
-        "relative_strength": NaN,
+        "resistance": 2097.4,
+        "relative_strength": -9.2,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 47.25,
@@ -1850,11 +1850,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 2106.0,
-          "volume": 6106256
-        },
         {
           "date": "2026-11-16",
           "close": 2153.5,
@@ -1997,16 +1992,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 3519779
+          "close": 1946.4,
+          "volume": 3325061
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1954.0,
+          "volume": 4168023
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (64.45) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (66.05) and price position relative to SMA50 (2027.9). Technical analysis only — verify with fundamentals.",
+        "target_price": 2051.7,
+        "stop_loss": 1856.3,
         "risk": "Medium"
       }
     },
@@ -2014,43 +2014,43 @@
       "symbol": "BPCL",
       "name": "BPCL",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 291.8,
-      "high": 293.0,
-      "low": 289.95,
-      "volume": 3161128,
-      "market_cap": 1270314434560,
-      "pe_ratio": 7.92,
-      "pb_ratio": 1.23,
+      "price": 293.3,
+      "change": 0.5,
+      "change_pct": 0.17,
+      "open": 292.7,
+      "high": 293.3,
+      "low": 289.0,
+      "volume": 9152395,
+      "market_cap": 1272483676160,
+      "pe_ratio": 7.93,
+      "pb_ratio": 1.24,
       "eps": 36.98,
-      "dividend_yield": 685.0,
+      "dividend_yield": 683.0,
       "roe": 16.17,
       "debt_to_equity": 62.16,
       "week52_high": 391.65,
       "week52_low": 266.6,
       "technicals": {
-        "rsi": 41.33,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 38.48,
+        "macd": -2.06,
+        "macd_signal": -2.06,
+        "sma20": 296.16,
+        "sma50": 299.34,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 303.93,
+        "bb_middle": 296.16,
+        "bb_lower": 288.4
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.17,
+        "atr": 6.11,
+        "volatility_30d": 22.65,
         "max_drawdown": -9.14,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -1.7,
         "support": 290.65,
-        "resistance": 311.5,
-        "relative_strength": NaN,
+        "resistance": 305.0,
+        "relative_strength": -3.87,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 47.31,
@@ -2059,11 +2059,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 302.0,
-          "volume": 4413031
-        },
         {
           "date": "2026-11-16",
           "close": 305.3,
@@ -2206,16 +2201,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 3161128
+          "close": 292.8,
+          "volume": 3060101
+        },
+        {
+          "date": "2026-12-29",
+          "close": 293.3,
+          "volume": 9152395
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.33) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (38.48) and price position relative to SMA50 (299.34). Technical analysis only — verify with fundamentals.",
+        "target_price": 307.97,
+        "stop_loss": 278.63,
         "risk": "Medium"
       }
     },
@@ -2223,43 +2223,43 @@
       "symbol": "CIPLA",
       "name": "Cipla",
       "sector": "Pharma",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1540.0,
-      "high": 1547.5,
-      "low": 1521.9,
-      "volume": 958631,
-      "market_cap": 1243264974848,
-      "pe_ratio": 42.94,
-      "pb_ratio": 3.51,
+      "price": 1513.0,
+      "change": -25.9,
+      "change_pct": -1.68,
+      "open": 1545.0,
+      "high": 1547.0,
+      "low": 1506.5,
+      "volume": 2230666,
+      "market_cap": 1222340509696,
+      "pe_ratio": 42.22,
+      "pb_ratio": 3.45,
       "eps": 35.84,
-      "dividend_yield": 85.0,
+      "dividend_yield": 84.0,
       "roe": 8.33,
       "debt_to_equity": 1.97,
       "week52_high": 1594.9,
       "week52_low": 1165.7,
       "technicals": {
-        "rsi": 30.52,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 29.43,
+        "macd": 30.52,
+        "macd_signal": 30.52,
+        "sma20": 1506.33,
+        "sma50": 1434.61,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1577.52,
+        "bb_middle": 1506.33,
+        "bb_lower": 1435.14
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -5.98,
-        "sharpe_ratio": NaN,
+        "risk_score": 5,
+        "beta": 0.55,
+        "atr": 37.61,
+        "volatility_30d": 25.92,
+        "max_drawdown": -5.68,
+        "sharpe_ratio": 2.58,
         "support": 1433.2,
         "resistance": 1589.5,
-        "relative_strength": NaN,
+        "relative_strength": 8.56,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 36.26,
@@ -2268,11 +2268,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1391.8,
-          "volume": 1022855
-        },
         {
           "date": "2026-11-16",
           "close": 1394.5,
@@ -2415,16 +2410,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 958631
+          "close": 1538.9,
+          "volume": 930598
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1513.0,
+          "volume": 2230666
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (30.52) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (29.43) and price position relative to SMA50 (1434.61). Technical analysis only — verify with fundamentals.",
+        "target_price": 1588.65,
+        "stop_loss": 1437.35,
         "risk": "Medium"
       }
     },
@@ -2432,56 +2432,51 @@
       "symbol": "COALINDIA",
       "name": "Coal India",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 384.25,
-      "high": 384.75,
-      "low": 380.3,
-      "volume": 5675941,
-      "market_cap": 2371109781504,
-      "pe_ratio": 7.11,
-      "pb_ratio": 1.86,
+      "price": 382.2,
+      "change": -2.55,
+      "change_pct": -0.66,
+      "open": 382.0,
+      "high": 383.65,
+      "low": 379.95,
+      "volume": 6145855,
+      "market_cap": 2355394772992,
+      "pe_ratio": 7.06,
+      "pb_ratio": 1.85,
       "eps": 54.14,
-      "dividend_yield": 1071.0,
+      "dividend_yield": 1066.0,
       "roe": 28.33,
       "debt_to_equity": 12.02,
       "week52_high": 491.25,
-      "week52_low": 380.05,
+      "week52_low": 379.95,
       "technicals": {
-        "rsi": 41.25,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 36.2,
+        "macd": -2.52,
+        "macd_signal": -2.52,
+        "sma20": 387.41,
+        "sma50": 391.35,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 394.03,
+        "bb_middle": 387.41,
+        "bb_lower": 380.78
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.49,
+        "atr": 5.3,
+        "volatility_30d": 13.51,
         "max_drawdown": -8.49,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -3.02,
         "support": 382.2,
         "resistance": 393.8,
-        "relative_strength": NaN,
+        "relative_strength": -3.78,
         "near_52w_high": false,
-        "near_52w_low": false,
+        "near_52w_low": true,
         "payout_ratio": 48.95,
         "ex_dividend_date": "2026-11-04",
         "next_earnings_date": "2027-02-11",
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 403.5,
-          "volume": 4674518
-        },
         {
           "date": "2026-11-16",
           "close": 397.5,
@@ -2624,16 +2619,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 5675941
+          "close": 384.75,
+          "volume": 5453832
+        },
+        {
+          "date": "2026-12-29",
+          "close": 382.2,
+          "volume": 6145855
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.25) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (36.2) and price position relative to SMA50 (391.35). Technical analysis only — verify with fundamentals.",
+        "target_price": 401.31,
+        "stop_loss": 363.09,
         "risk": "Medium"
       }
     },
@@ -2641,44 +2641,44 @@
       "symbol": "DIVISLAB",
       "name": "Divi's Labs",
       "sector": "Pharma",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 12929.0,
-      "high": 12972.0,
-      "low": 12736.0,
-      "volume": 306475,
-      "market_cap": 3438879965184,
-      "pe_ratio": 102.22,
-      "pb_ratio": 19.09,
+      "price": 13253.0,
+      "change": 299.0,
+      "change_pct": 2.31,
+      "open": 12900.0,
+      "high": 13280.0,
+      "low": 12894.0,
+      "volume": 811905,
+      "market_cap": 3518255071232,
+      "pe_ratio": 104.58,
+      "pb_ratio": 19.53,
       "eps": 126.73,
       "dividend_yield": 23.0,
       "roe": 20.13,
       "debt_to_equity": 0.03,
-      "week52_high": 13040.0,
+      "week52_high": 13280.0,
       "week52_low": 5647.5,
       "technicals": {
-        "rsi": 36.07,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 42.68,
+        "macd": 447.2,
+        "macd_signal": 447.2,
+        "sma20": 12756.05,
+        "sma50": 11350.33,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 13202.09,
+        "bb_middle": 12756.05,
+        "bb_lower": 12310.01
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 6,
+        "beta": 0.59,
+        "atr": 287.0,
+        "volatility_30d": 27.53,
         "max_drawdown": -6.65,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 5.94,
         "support": 12134.0,
-        "resistance": 12929.0,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "resistance": 13253.0,
+        "relative_strength": 19.68,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 23.67,
         "ex_dividend_date": "2026-07-24",
@@ -2686,11 +2686,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 11442.0,
-          "volume": 536553
-        },
         {
           "date": "2026-11-16",
           "close": 11080.0,
@@ -2833,16 +2828,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 306475
+          "close": 12954.0,
+          "volume": 298020
+        },
+        {
+          "date": "2026-12-29",
+          "close": 13253.0,
+          "volume": 811905
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (36.07) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (42.68) and price position relative to SMA50 (11350.33). Technical analysis only — verify with fundamentals.",
+        "target_price": 13915.65,
+        "stop_loss": 12590.35,
         "risk": "Medium"
       }
     },
@@ -2850,43 +2850,43 @@
       "symbol": "DRREDDY",
       "name": "Dr Reddy's",
       "sector": "Pharma",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1302.0,
-      "high": 1366.0,
-      "low": 1302.0,
-      "volume": 6293324,
-      "market_cap": 1132571000832,
-      "pe_ratio": 40.44,
+      "price": 1358.0,
+      "change": -0.5,
+      "change_pct": -0.04,
+      "open": 1356.8,
+      "high": 1364.7,
+      "low": 1349.0,
+      "volume": 4039735,
+      "market_cap": 1132154191872,
+      "pe_ratio": 40.43,
       "pb_ratio": 2.93,
       "eps": 33.59,
-      "dividend_yield": 60.0,
+      "dividend_yield": 59.0,
       "roe": 7.34,
       "debt_to_equity": 18.57,
       "week52_high": 1452.3,
       "week52_low": 1101.0,
       "technicals": {
-        "rsi": 54.81,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 48.1,
+        "macd": -4.06,
+        "macd_signal": -4.06,
+        "sma20": 1379.62,
+        "sma50": 1357.57,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1451.11,
+        "bb_middle": 1379.62,
+        "bb_lower": 1308.12
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 0.44,
+        "atr": 36.59,
+        "volatility_30d": 26.14,
         "max_drawdown": -8.68,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.59,
         "support": 1321.2,
         "resistance": 1446.8,
-        "relative_strength": NaN,
+        "relative_strength": -1.38,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 23.82,
@@ -2895,11 +2895,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1380.0,
-          "volume": 1308089
-        },
         {
           "date": "2026-11-16",
           "close": 1377.9,
@@ -3042,16 +3037,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 6293324
+          "close": 1358.5,
+          "volume": 6264059
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1358.0,
+          "volume": 4039735
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (54.81) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (48.1) and price position relative to SMA50 (1357.57). Technical analysis only — verify with fundamentals.",
+        "target_price": 1425.9,
+        "stop_loss": 1290.1,
         "risk": "Medium"
       }
     },
@@ -3059,44 +3059,44 @@
       "symbol": "EICHERMOT",
       "name": "Eicher Motors",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 8365.0,
-      "high": 8439.5,
-      "low": 8261.5,
-      "volume": 246072,
-      "market_cap": 2317044678656,
-      "pe_ratio": 38.81,
-      "pb_ratio": 8.93,
+      "price": 8400.0,
+      "change": -39.5,
+      "change_pct": -0.47,
+      "open": 8455.0,
+      "high": 8510.0,
+      "low": 8379.5,
+      "volume": 310317,
+      "market_cap": 2306200043520,
+      "pe_ratio": 38.63,
+      "pb_ratio": 8.89,
       "eps": 217.45,
-      "dividend_yield": 98.0,
+      "dividend_yield": 97.0,
       "roe": 24.89,
       "debt_to_equity": 1.98,
       "week52_high": 8530.0,
       "week52_low": 6442.0,
       "technicals": {
-        "rsi": 54.67,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 49.73,
+        "macd": 153.27,
+        "macd_signal": 153.27,
+        "sma20": 8293.45,
+        "sma50": 7860.14,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 8539.58,
+        "bb_middle": 8293.45,
+        "bb_lower": 8047.32
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -6.18,
-        "sharpe_ratio": NaN,
+        "beta": 0.82,
+        "atr": 146.29,
+        "volatility_30d": 21.81,
+        "max_drawdown": -5.73,
+        "sharpe_ratio": 3.78,
         "support": 8070.0,
         "resistance": 8460.0,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "relative_strength": 10.61,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 37.71,
         "ex_dividend_date": "2026-07-31",
@@ -3104,11 +3104,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 7650.0,
-          "volume": 523543
-        },
         {
           "date": "2026-11-16",
           "close": 7599.0,
@@ -3251,16 +3246,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 246072
+          "close": 8439.5,
+          "volume": 246115
+        },
+        {
+          "date": "2026-12-29",
+          "close": 8400.0,
+          "volume": 310317
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (54.67) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (49.73) and price position relative to SMA50 (7860.14). Technical analysis only — verify with fundamentals.",
+        "target_price": 8820.0,
+        "stop_loss": 7980.0,
         "risk": "Medium"
       }
     },
@@ -3268,16 +3268,16 @@
       "symbol": "GRASIM",
       "name": "Grasim",
       "sector": "Infrastructure",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 3086.9,
-      "high": 3140.2,
-      "low": 3078.4,
-      "volume": 565923,
-      "market_cap": 2120942878720,
-      "pe_ratio": 43.28,
-      "pb_ratio": 1.98,
+      "price": 3109.4,
+      "change": -17.5,
+      "change_pct": -0.56,
+      "open": 3126.9,
+      "high": 3127.0,
+      "low": 3081.3,
+      "volume": 435052,
+      "market_cap": 2109072867328,
+      "pe_ratio": 43.04,
+      "pb_ratio": 1.97,
       "eps": 72.25,
       "dividend_yield": 32.0,
       "roe": 6.38,
@@ -3285,26 +3285,26 @@
       "week52_high": 3411.1,
       "week52_low": 2502.5,
       "technicals": {
-        "rsi": 25.78,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 29.7,
+        "macd": 8.63,
+        "macd_signal": 8.63,
+        "sma20": 3113.67,
+        "sma50": 3074.22,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 3188.02,
+        "bb_middle": 3113.67,
+        "bb_lower": 3039.32
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -9.31,
-        "sharpe_ratio": NaN,
+        "beta": 1.11,
+        "atr": 65.14,
+        "volatility_30d": 22.77,
+        "max_drawdown": -7.85,
+        "sharpe_ratio": 0.14,
         "support": 3026.0,
-        "resistance": 3239.0,
-        "relative_strength": NaN,
+        "resistance": 3171.1,
+        "relative_strength": 0.87,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 13.84,
@@ -3313,11 +3313,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 3034.0,
-          "volume": 1510159
-        },
         {
           "date": "2026-11-16",
           "close": 3084.4,
@@ -3460,16 +3455,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 565923
+          "close": 3126.9,
+          "volume": 551709
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3109.4,
+          "volume": 435052
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (25.78) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (29.7) and price position relative to SMA50 (3074.22). Technical analysis only — verify with fundamentals.",
+        "target_price": 3264.87,
+        "stop_loss": 2953.93,
         "risk": "Medium"
       }
     },
@@ -3477,43 +3477,43 @@
       "symbol": "HCLTECH",
       "name": "HCL Tech",
       "sector": "IT",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1393.4,
-      "high": 1410.0,
-      "low": 1384.6,
-      "volume": 1190873,
-      "market_cap": 3816341897216,
-      "pe_ratio": 20.86,
-      "pb_ratio": 5.1,
+      "price": 1399.9,
+      "change": -10.1,
+      "change_pct": -0.72,
+      "open": 1402.0,
+      "high": 1410.2,
+      "low": 1384.9,
+      "volume": 1534444,
+      "market_cap": 3789005258752,
+      "pe_ratio": 20.71,
+      "pb_ratio": 5.06,
       "eps": 67.59,
-      "dividend_yield": 344.0,
+      "dividend_yield": 340.0,
       "roe": 24.65,
       "debt_to_equity": 7.91,
       "week52_high": 1780.1,
       "week52_low": 1030.0,
       "technicals": {
-        "rsi": 70.63,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 80.48,
+        "macd": 0.89,
+        "macd_signal": 0.89,
+        "sma20": 1466.26,
+        "sma50": 1426.28,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1593.05,
+        "bb_middle": 1466.26,
+        "bb_lower": 1339.47
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 6,
+        "beta": 0.88,
+        "atr": 42.44,
+        "volatility_30d": 38.58,
         "max_drawdown": -13.12,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 0.27,
         "support": 1378.5,
         "resistance": 1604.6,
-        "relative_strength": NaN,
+        "relative_strength": 1.17,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 88.8,
@@ -3522,11 +3522,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1378.0,
-          "volume": 2089627
-        },
         {
           "date": "2026-11-16",
           "close": 1384.6,
@@ -3669,16 +3664,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1190873
+          "close": 1410.0,
+          "volume": 1133005
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1399.9,
+          "volume": 1534444
         }
       ],
       "ai": {
         "signal": "Sell",
         "confidence": "Medium",
-        "reasoning": "Based on RSI (70.63) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (80.48) and price position relative to SMA50 (1426.28). Technical analysis only — verify with fundamentals.",
+        "target_price": 1469.9,
+        "stop_loss": 1329.9,
         "risk": "Medium"
       }
     },
@@ -3686,43 +3686,43 @@
       "symbol": "HDFCBANK",
       "name": "HDFC Bank",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 860.0,
-      "high": 861.8,
-      "low": 851.1,
-      "volume": 15501189,
-      "market_cap": 13237518073856,
-      "pe_ratio": 18.74,
-      "pb_ratio": 2.17,
+      "price": 850.75,
+      "change": -6.8,
+      "change_pct": -0.79,
+      "open": 861.4,
+      "high": 862.8,
+      "low": 845.2,
+      "volume": 46656930,
+      "market_cap": 13132551421952,
+      "pe_ratio": 18.6,
+      "pb_ratio": 2.15,
       "eps": 45.75,
-      "dividend_yield": 151.0,
+      "dividend_yield": 152.0,
       "roe": 11.0,
       "debt_to_equity": 0.0,
       "week52_high": 1006.4,
       "week52_low": 669.2,
       "technicals": {
-        "rsi": 47.43,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 44.32,
+        "macd": 12.52,
+        "macd_signal": 12.52,
+        "sma20": 866.34,
+        "sma50": 806.29,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 881.73,
+        "bb_middle": 866.34,
+        "bb_lower": 850.95
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.26,
+        "atr": 14.95,
+        "volatility_30d": 21.53,
         "max_drawdown": -6.67,
-        "sharpe_ratio": NaN,
-        "support": 854.0,
+        "sharpe_ratio": 1.47,
+        "support": 850.75,
         "resistance": 879.0,
-        "relative_strength": NaN,
+        "relative_strength": 4.26,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 24.04,
@@ -3731,11 +3731,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 804.0,
-          "volume": 23442886
-        },
         {
           "date": "2026-11-16",
           "close": 816.5,
@@ -3878,16 +3873,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 15501189
+          "close": 857.55,
+          "volume": 15191390
+        },
+        {
+          "date": "2026-12-29",
+          "close": 850.75,
+          "volume": 46656930
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (47.43) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (44.32) and price position relative to SMA50 (806.29). Technical analysis only — verify with fundamentals.",
+        "target_price": 893.29,
+        "stop_loss": 808.21,
         "risk": "Medium"
       }
     },
@@ -3895,43 +3895,43 @@
       "symbol": "HDFCLIFE",
       "name": "HDFC Life",
       "sector": "Financial Services",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 583.15,
-      "high": 589.9,
-      "low": 578.7,
-      "volume": 1458086,
-      "market_cap": 1281466695680,
-      "pe_ratio": 62.29,
-      "pb_ratio": 6.75,
-      "eps": 9.47,
+      "price": 587.3,
+      "change": -2.6,
+      "change_pct": -0.44,
+      "open": 590.0,
+      "high": 592.75,
+      "low": 581.35,
+      "volume": 1228222,
+      "market_cap": 1275818541056,
+      "pe_ratio": 62.75,
+      "pb_ratio": 6.72,
+      "eps": 9.36,
       "dividend_yield": 36.0,
       "roe": 11.26,
       "debt_to_equity": 15.92,
       "week52_high": 779.9,
       "week52_low": 508.05,
       "technicals": {
-        "rsi": 57.63,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 59.06,
+        "macd": 3.79,
+        "macd_signal": 3.79,
+        "sma20": 589.84,
+        "sma50": 570.88,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 610.51,
+        "bb_middle": 589.84,
+        "bb_lower": 569.16
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 1.0,
+        "atr": 13.28,
+        "volatility_30d": 26.01,
         "max_drawdown": -8.29,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -1.1,
         "support": 574.4,
         "resistance": 612.65,
-        "relative_strength": NaN,
+        "relative_strength": -2.78,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 22.18,
@@ -3940,11 +3940,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 592.25,
-          "volume": 2996551
-        },
         {
           "date": "2026-11-16",
           "close": 604.5,
@@ -4087,16 +4082,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1458086
+          "close": 589.9,
+          "volume": 1418720
+        },
+        {
+          "date": "2026-12-29",
+          "close": 587.3,
+          "volume": 1228222
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (57.63) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (59.06) and price position relative to SMA50 (570.88). Technical analysis only — verify with fundamentals.",
+        "target_price": 616.66,
+        "stop_loss": 557.93,
         "risk": "Medium"
       }
     },
@@ -4104,43 +4104,43 @@
       "symbol": "HEROMOTOCO",
       "name": "Hero MotoCorp",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 5234.0,
-      "high": 5250.0,
-      "low": 5166.0,
-      "volume": 200002,
-      "market_cap": 1050849574912,
-      "pe_ratio": 17.52,
-      "pb_ratio": 4.49,
+      "price": 5261.0,
+      "change": 11.0,
+      "change_pct": 0.21,
+      "open": 5250.5,
+      "high": 5311.0,
+      "low": 5215.0,
+      "volume": 336851,
+      "market_cap": 1053051387904,
+      "pe_ratio": 17.56,
+      "pb_ratio": 4.5,
       "eps": 299.65,
-      "dividend_yield": 354.0,
+      "dividend_yield": 352.0,
       "roe": 26.93,
       "debt_to_equity": 6.01,
       "week52_high": 6049.0,
       "week52_low": 4671.5,
       "technicals": {
-        "rsi": 41.78,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 46.86,
+        "macd": -39.75,
+        "macd_signal": -39.75,
+        "sma20": 5348.35,
+        "sma50": 5358.33,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 5535.87,
+        "bb_middle": 5348.35,
+        "bb_lower": 5160.83
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -9.9,
-        "sharpe_ratio": NaN,
+        "risk_score": 5,
+        "beta": 0.92,
+        "atr": 130.36,
+        "volatility_30d": 33.07,
+        "max_drawdown": -9.66,
+        "sharpe_ratio": -0.51,
         "support": 5230.0,
-        "resistance": 5732.0,
-        "relative_strength": NaN,
+        "resistance": 5575.0,
+        "relative_strength": -1.77,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 61.74,
@@ -4149,11 +4149,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 5385.0,
-          "volume": 534877
-        },
         {
           "date": "2026-11-16",
           "close": 5359.5,
@@ -4296,16 +4291,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 200002
+          "close": 5250.0,
+          "volume": 193510
+        },
+        {
+          "date": "2026-12-29",
+          "close": 5261.0,
+          "volume": 336851
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.78) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (46.86) and price position relative to SMA50 (5358.33). Technical analysis only — verify with fundamentals.",
+        "target_price": 5524.05,
+        "stop_loss": 4997.95,
         "risk": "Medium"
       }
     },
@@ -4313,16 +4313,16 @@
       "symbol": "HINDALCO",
       "name": "Hindalco",
       "sector": "Metals",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 918.0,
-      "high": 918.0,
-      "low": 906.1,
-      "volume": 3028734,
-      "market_cap": 2037810593792,
-      "pe_ratio": 10.64,
-      "pb_ratio": 1.28,
+      "price": 901.7,
+      "change": -16.3,
+      "change_pct": -1.78,
+      "open": 914.0,
+      "high": 917.3,
+      "low": 900.0,
+      "volume": 5018244,
+      "market_cap": 2001627250688,
+      "pe_ratio": 10.46,
+      "pb_ratio": 1.25,
       "eps": 86.24,
       "dividend_yield": 54.0,
       "roe": 13.03,
@@ -4330,26 +4330,26 @@
       "week52_high": 1176.0,
       "week52_low": 835.95,
       "technicals": {
-        "rsi": 33.75,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 32.44,
+        "macd": -1.09,
+        "macd_signal": -1.09,
+        "sma20": 918.0,
+        "sma50": 915.76,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 932.9,
+        "bb_middle": 918.0,
+        "bb_lower": 903.11
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -9.0,
-        "sharpe_ratio": NaN,
-        "support": 905.45,
+        "beta": 0.9,
+        "atr": 16.59,
+        "volatility_30d": 23.34,
+        "max_drawdown": -8.94,
+        "sharpe_ratio": -1.06,
+        "support": 901.7,
         "resistance": 928.25,
-        "relative_strength": NaN,
+        "relative_strength": -2.28,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 5.8,
@@ -4358,11 +4358,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 943.6,
-          "volume": 8856292
-        },
         {
           "date": "2026-11-16",
           "close": 923.3,
@@ -4505,16 +4500,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 3028734
+          "close": 918.0,
+          "volume": 3028934
+        },
+        {
+          "date": "2026-12-29",
+          "close": 901.7,
+          "volume": 5018244
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (33.75) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (32.44) and price position relative to SMA50 (915.76). Technical analysis only — verify with fundamentals.",
+        "target_price": 946.79,
+        "stop_loss": 856.62,
         "risk": "Medium"
       }
     },
@@ -4522,43 +4522,43 @@
       "symbol": "HINDUNILVR",
       "name": "HUL",
       "sector": "FMCG",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 2125.0,
-      "high": 2149.0,
-      "low": 2110.1,
-      "volume": 1072759,
-      "market_cap": 5049271451648,
-      "pe_ratio": 47.71,
-      "pb_ratio": 10.34,
+      "price": 2149.8,
+      "change": 0.8,
+      "change_pct": 0.04,
+      "open": 2141.1,
+      "high": 2152.9,
+      "low": 2125.1,
+      "volume": 1475016,
+      "market_cap": 5051151548416,
+      "pe_ratio": 47.73,
+      "pb_ratio": 10.35,
       "eps": 45.04,
-      "dividend_yield": 193.0,
+      "dividend_yield": 191.0,
       "roe": 21.56,
       "debt_to_equity": 3.4,
       "week52_high": 2479.6,
       "week52_low": 1758.2,
       "technicals": {
-        "rsi": 44.2,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 48.0,
+        "macd": 26.32,
+        "macd_signal": 26.32,
+        "sma20": 2182.97,
+        "sma50": 2042.69,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2246.34,
+        "bb_middle": 2182.97,
+        "bb_lower": 2119.59
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 1.05,
+        "atr": 42.58,
+        "volatility_30d": 26.72,
         "max_drawdown": -5.69,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 2.2,
         "support": 2125.0,
         "resistance": 2253.3,
-        "relative_strength": NaN,
+        "relative_strength": 7.54,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 91.03,
@@ -4567,11 +4567,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1992.9,
-          "volume": 1268888
-        },
         {
           "date": "2026-11-16",
           "close": 2000.3,
@@ -4714,16 +4709,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1072759
+          "close": 2149.0,
+          "volume": 1026549
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2149.8,
+          "volume": 1475016
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (44.2) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (48.0) and price position relative to SMA50 (2042.69). Technical analysis only — verify with fundamentals.",
+        "target_price": 2257.29,
+        "stop_loss": 2042.31,
         "risk": "Medium"
       }
     },
@@ -4731,44 +4731,44 @@
       "symbol": "ICICIBANK",
       "name": "ICICI Bank",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1633.5,
-      "high": 1652.6,
-      "low": 1621.3,
-      "volume": 5451760,
-      "market_cap": 11830517825536,
-      "pe_ratio": 20.21,
-      "pb_ratio": 3.03,
+      "price": 1642.1,
+      "change": -3.9,
+      "change_pct": -0.24,
+      "open": 1650.0,
+      "high": 1658.8,
+      "low": 1637.2,
+      "volume": 9724097,
+      "market_cap": 11802487291904,
+      "pe_ratio": 20.17,
+      "pb_ratio": 3.02,
       "eps": 81.43,
-      "dividend_yield": 74.0,
+      "dividend_yield": 73.0,
       "roe": 16.49,
       "debt_to_equity": 0.0,
       "week52_high": 1685.1,
       "week52_low": 1187.6,
       "technicals": {
-        "rsi": 66.26,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 69.56,
+        "macd": 18.21,
+        "macd_signal": 18.21,
+        "sma20": 1649.48,
+        "sma50": 1561.54,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1682.46,
+        "bb_middle": 1649.48,
+        "bb_lower": 1616.5
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 1.3,
+        "atr": 26.34,
+        "volatility_30d": 26.72,
         "max_drawdown": -3.86,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 1.03,
         "support": 1620.0,
-        "resistance": 1685.1,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "resistance": 1678.4,
+        "relative_strength": 3.67,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 14.74,
         "ex_dividend_date": "2026-08-03",
@@ -4776,11 +4776,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1583.6,
-          "volume": 11440109
-        },
         {
           "date": "2026-11-16",
           "close": 1585.0,
@@ -4923,16 +4918,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 5451760
+          "close": 1646.0,
+          "volume": 5451873
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1642.1,
+          "volume": 9724097
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (66.26) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (69.56) and price position relative to SMA50 (1561.54). Technical analysis only — verify with fundamentals.",
+        "target_price": 1724.2,
+        "stop_loss": 1559.99,
         "risk": "Medium"
       }
     },
@@ -4940,16 +4940,16 @@
       "symbol": "INDUSINDBK",
       "name": "IndusInd Bank",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1006.5,
-      "high": 1012.5,
-      "low": 995.1,
-      "volume": 2302459,
-      "market_cap": 786936168448,
-      "pe_ratio": 26.11,
-      "pb_ratio": 1.16,
+      "price": 988.0,
+      "change": -22.0,
+      "change_pct": -2.18,
+      "open": 1008.9,
+      "high": 1012.2,
+      "low": 988.0,
+      "volume": 1505306,
+      "market_cap": 769794965504,
+      "pe_ratio": 25.54,
+      "pb_ratio": 1.13,
       "eps": 38.68,
       "dividend_yield": 15.0,
       "roe": 4.51,
@@ -4957,26 +4957,26 @@
       "week52_high": 1077.85,
       "week52_low": 750.5,
       "technicals": {
-        "rsi": 39.42,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 42.95,
+        "macd": 20.29,
+        "macd_signal": 20.29,
+        "sma20": 972.96,
+        "sma50": 927.46,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1030.53,
+        "bb_middle": 972.96,
+        "bb_lower": 915.4
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -8.4,
-        "sharpe_ratio": NaN,
+        "risk_score": 5,
+        "beta": 1.12,
+        "atr": 29.25,
+        "volatility_30d": 37.21,
+        "max_drawdown": -8.34,
+        "sharpe_ratio": 1.79,
         "support": 919.35,
         "resistance": 1015.45,
-        "relative_strength": NaN,
+        "relative_strength": 8.1,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 3.89,
@@ -4985,11 +4985,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 914.4,
-          "volume": 2303205
-        },
         {
           "date": "2026-11-16",
           "close": 914.55,
@@ -5132,16 +5127,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 2302459
+          "close": 1010.0,
+          "volume": 2264966
+        },
+        {
+          "date": "2026-12-29",
+          "close": 988.0,
+          "volume": 1505306
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (39.42) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (42.95) and price position relative to SMA50 (927.46). Technical analysis only — verify with fundamentals.",
+        "target_price": 1037.4,
+        "stop_loss": 938.6,
         "risk": "Medium"
       }
     },
@@ -5149,43 +5149,43 @@
       "symbol": "INFY",
       "name": "Infosys",
       "sector": "IT",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1090.0,
-      "high": 1097.7,
-      "low": 1081.5,
-      "volume": 4082106,
-      "market_cap": 4428586811392,
-      "pe_ratio": 14.56,
-      "pb_ratio": 4.54,
+      "price": 1088.5,
+      "change": -4.8,
+      "change_pct": -0.44,
+      "open": 1091.0,
+      "high": 1092.5,
+      "low": 1077.1,
+      "volume": 4347113,
+      "market_cap": 4409143590912,
+      "pe_ratio": 14.49,
+      "pb_ratio": 4.52,
       "eps": 75.1,
-      "dividend_yield": 480.0,
+      "dividend_yield": 476.0,
       "roe": 29.95,
       "debt_to_equity": 8.57,
       "week52_high": 1728.0,
       "week52_low": 980.4,
       "technicals": {
-        "rsi": 69.68,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 71.86,
+        "macd": -13.53,
+        "macd_signal": -13.53,
+        "sma20": 1153.55,
+        "sma50": 1142.72,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1258.77,
+        "bb_middle": 1153.55,
+        "bb_lower": 1048.33
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 0.96,
+        "atr": 27.79,
+        "volatility_30d": 31.83,
         "max_drawdown": -13.51,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -1.4,
         "support": 1083.5,
         "resistance": 1252.8,
-        "relative_strength": NaN,
+        "relative_strength": -4.88,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 67.78,
@@ -5194,11 +5194,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1141.5,
-          "volume": 5936229
-        },
         {
           "date": "2026-11-16",
           "close": 1145.1,
@@ -5341,16 +5336,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 4082106
+          "close": 1093.3,
+          "volume": 3898791
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1088.5,
+          "volume": 4347113
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (69.68) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Sell",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (71.86) and price position relative to SMA50 (1142.72). Technical analysis only — verify with fundamentals.",
+        "target_price": 1142.92,
+        "stop_loss": 1034.08,
         "risk": "Medium"
       }
     },
@@ -5358,43 +5358,43 @@
       "symbol": "ITC",
       "name": "ITC",
       "sector": "FMCG",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 295.65,
-      "high": 298.15,
-      "low": 293.95,
-      "volume": 30726608,
-      "market_cap": 3724798590976,
-      "pe_ratio": 19.68,
-      "pb_ratio": 5.23,
+      "price": 298.05,
+      "change": 0.85,
+      "change_pct": 0.29,
+      "open": 297.2,
+      "high": 298.9,
+      "low": 294.55,
+      "volume": 13533351,
+      "market_cap": 3735451336704,
+      "pe_ratio": 19.74,
+      "pb_ratio": 5.24,
       "eps": 15.1,
-      "dividend_yield": 540.0,
+      "dividend_yield": 538.0,
       "roe": 26.79,
       "debt_to_equity": 0.68,
       "week52_high": 404.8,
       "week52_low": 252.8,
       "technicals": {
-        "rsi": 46.58,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 47.63,
+        "macd": 2.11,
+        "macd_signal": 2.11,
+        "sma20": 301.63,
+        "sma50": 288.86,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 307.61,
+        "bb_middle": 301.63,
+        "bb_lower": 295.65
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.0,
+        "atr": 5.85,
+        "volatility_30d": 21.21,
         "max_drawdown": -5.17,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 0.21,
         "support": 296.5,
-        "resistance": 310.55,
-        "relative_strength": NaN,
+        "resistance": 308.25,
+        "relative_strength": 1.06,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 96.22,
@@ -5403,11 +5403,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 285.0,
-          "volume": 8329401
-        },
         {
           "date": "2026-11-16",
           "close": 295.1,
@@ -5550,16 +5545,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 30726608
+          "close": 297.2,
+          "volume": 30423744
+        },
+        {
+          "date": "2026-12-29",
+          "close": 298.05,
+          "volume": 13533351
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (46.58) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (47.63) and price position relative to SMA50 (288.86). Technical analysis only — verify with fundamentals.",
+        "target_price": 312.95,
+        "stop_loss": 283.15,
         "risk": "Medium"
       }
     },
@@ -5567,16 +5567,16 @@
       "symbol": "JSWSTEEL",
       "name": "JSW Steel",
       "sector": "Metals",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1305.2,
-      "high": 1309.9,
-      "low": 1295.0,
-      "volume": 696658,
-      "market_cap": 3198620532736,
-      "pe_ratio": 11.21,
-      "pb_ratio": 2.82,
+      "price": 1318.9,
+      "change": 9.0,
+      "change_pct": 0.69,
+      "open": 1310.4,
+      "high": 1320.0,
+      "low": 1298.9,
+      "volume": 1251453,
+      "market_cap": 3220597374976,
+      "pe_ratio": 11.29,
+      "pb_ratio": 2.84,
       "eps": 116.85,
       "dividend_yield": 54.0,
       "roe": 31.93,
@@ -5584,27 +5584,27 @@
       "week52_high": 1370.0,
       "week52_low": 1089.4,
       "technicals": {
-        "rsi": 45.25,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 40.1,
+        "macd": 1.5,
+        "macd_signal": 1.5,
+        "sma20": 1319.1,
+        "sma50": 1304.74,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1351.66,
+        "bb_middle": 1319.1,
+        "bb_lower": 1286.53
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.83,
+        "atr": 23.44,
+        "volatility_30d": 19.05,
         "max_drawdown": -8.2,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.78,
         "support": 1300.5,
         "resistance": 1358.6,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "relative_strength": -1.11,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 6.1,
         "ex_dividend_date": "2026-07-07",
@@ -5612,11 +5612,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1348.0,
-          "volume": 1611804
-        },
         {
           "date": "2026-11-16",
           "close": 1334.6,
@@ -5759,16 +5754,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 696658
+          "close": 1309.9,
+          "volume": 661677
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1318.9,
+          "volume": 1251453
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (45.25) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (40.1) and price position relative to SMA50 (1304.74). Technical analysis only — verify with fundamentals.",
+        "target_price": 1384.85,
+        "stop_loss": 1252.95,
         "risk": "Medium"
       }
     },
@@ -5776,16 +5776,16 @@
       "symbol": "KOTAKBANK",
       "name": "Kotak Bank",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 508.7,
-      "high": 517.75,
-      "low": 506.45,
-      "volume": 7550805,
-      "market_cap": 5141761097728,
-      "pe_ratio": 23.95,
-      "pb_ratio": 2.64,
+      "price": 516.0,
+      "change": -0.75,
+      "change_pct": -0.15,
+      "open": 520.6,
+      "high": 520.6,
+      "low": 512.1,
+      "volume": 8166384,
+      "market_cap": 5134298382336,
+      "pe_ratio": 23.91,
+      "pb_ratio": 2.63,
       "eps": 21.58,
       "dividend_yield": 13.0,
       "roe": 11.83,
@@ -5793,27 +5793,27 @@
       "week52_high": 537.05,
       "week52_low": 345.5,
       "technicals": {
-        "rsi": 76.31,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 70.52,
+        "macd": 6.06,
+        "macd_signal": 6.06,
+        "sma20": 518.09,
+        "sma50": 491.25,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 527.31,
+        "bb_middle": 518.09,
+        "bb_lower": 508.86
       },
       "risk_metrics": {
-        "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 4,
+        "beta": 0.81,
+        "atr": 10.04,
+        "volatility_30d": 20.82,
         "max_drawdown": -3.9,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 1.58,
         "support": 510.0,
         "resistance": 529.95,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "relative_strength": 4.48,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 3.01,
         "ex_dividend_date": "2026-07-17",
@@ -5821,11 +5821,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 488.55,
-          "volume": 11257492
-        },
         {
           "date": "2026-11-16",
           "close": 494.2,
@@ -5968,16 +5963,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 7550805
+          "close": 516.75,
+          "volume": 7214503
+        },
+        {
+          "date": "2026-12-29",
+          "close": 516.0,
+          "volume": 8166384
         }
       ],
       "ai": {
         "signal": "Sell",
         "confidence": "Medium",
-        "reasoning": "Based on RSI (76.31) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (70.52) and price position relative to SMA50 (491.25). Technical analysis only — verify with fundamentals.",
+        "target_price": 541.8,
+        "stop_loss": 490.2,
         "risk": "Medium"
       }
     },
@@ -5985,16 +5985,16 @@
       "symbol": "LT",
       "name": "L&T",
       "sector": "Infrastructure",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 4225.0,
-      "high": 4252.9,
-      "low": 4191.4,
-      "volume": 1453122,
-      "market_cap": 5806365868032,
-      "pe_ratio": 32.51,
-      "pb_ratio": 5.14,
+      "price": 4187.0,
+      "change": -33.0,
+      "change_pct": -0.78,
+      "open": 4221.0,
+      "high": 4228.0,
+      "low": 4167.0,
+      "volume": 1264705,
+      "market_cap": 5760960430080,
+      "pe_ratio": 32.25,
+      "pb_ratio": 5.1,
       "eps": 129.82,
       "dividend_yield": 90.0,
       "roe": 17.88,
@@ -6002,26 +6002,26 @@
       "week52_high": 4440.0,
       "week52_low": 3288.1,
       "technicals": {
-        "rsi": 41.3,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 40.72,
+        "macd": 49.43,
+        "macd_signal": 49.43,
+        "sma20": 4200.49,
+        "sma50": 4059.57,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 4340.77,
+        "bb_middle": 4200.49,
+        "bb_lower": 4060.21
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.85,
+        "atr": 73.54,
+        "volatility_30d": 16.46,
         "max_drawdown": -3.84,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 0.28,
         "support": 4110.0,
         "resistance": 4324.8,
-        "relative_strength": NaN,
+        "relative_strength": 1.2,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 29.27,
@@ -6030,11 +6030,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 4143.8,
-          "volume": 1585695
-        },
         {
           "date": "2026-11-16",
           "close": 4140.0,
@@ -6177,16 +6172,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1453122
+          "close": 4220.0,
+          "volume": 1423559
+        },
+        {
+          "date": "2026-12-29",
+          "close": 4187.0,
+          "volume": 1264705
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.3) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (40.72) and price position relative to SMA50 (4059.57). Technical analysis only — verify with fundamentals.",
+        "target_price": 4396.35,
+        "stop_loss": 3977.65,
         "risk": "Medium"
       }
     },
@@ -6194,16 +6194,16 @@
       "symbol": "M&M",
       "name": "M&M",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 3455.0,
-      "high": 3475.0,
-      "low": 3421.0,
-      "volume": 1161589,
-      "market_cap": 4145031151616,
-      "pe_ratio": 19.99,
-      "pb_ratio": 3.94,
+      "price": 3457.2,
+      "change": 5.2,
+      "change_pct": 0.15,
+      "open": 3452.0,
+      "high": 3482.5,
+      "low": 3425.5,
+      "volume": 1221457,
+      "market_cap": 4151275159552,
+      "pe_ratio": 20.02,
+      "pb_ratio": 3.95,
       "eps": 172.65,
       "dividend_yield": 96.0,
       "roe": 20.07,
@@ -6211,26 +6211,26 @@
       "week52_high": 3839.9,
       "week52_low": 2744.3,
       "technicals": {
-        "rsi": 42.32,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 44.6,
+        "macd": 46.06,
+        "macd_signal": 46.06,
+        "sma20": 3448.09,
+        "sma50": 3276.08,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 3544.97,
+        "bb_middle": 3448.09,
+        "bb_lower": 3351.21
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -8.14,
-        "sharpe_ratio": NaN,
+        "beta": 1.31,
+        "atr": 69.51,
+        "volatility_30d": 21.34,
+        "max_drawdown": -6.74,
+        "sharpe_ratio": 1.2,
         "support": 3366.0,
         "resistance": 3525.0,
-        "relative_strength": NaN,
+        "relative_strength": 3.6,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 19.11,
@@ -6239,11 +6239,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 3333.0,
-          "volume": 1987890
-        },
         {
           "date": "2026-11-16",
           "close": 3339.0,
@@ -6386,16 +6381,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1161589
+          "close": 3452.0,
+          "volume": 1206599
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3457.2,
+          "volume": 1221457
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (42.32) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (44.6) and price position relative to SMA50 (3276.08). Technical analysis only — verify with fundamentals.",
+        "target_price": 3630.06,
+        "stop_loss": 3284.34,
         "risk": "Medium"
       }
     },
@@ -6403,43 +6403,43 @@
       "symbol": "MARUTI",
       "name": "Maruti Suzuki",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 13264.0,
-      "high": 13313.0,
-      "low": 13122.0,
-      "volume": 253557,
-      "market_cap": 4134393610240,
-      "pe_ratio": 30.74,
-      "pb_ratio": 3.79,
-      "eps": 427.82,
+      "price": 12963.0,
+      "change": -187.0,
+      "change_pct": -1.42,
+      "open": 13201.0,
+      "high": 13263.0,
+      "low": 12881.0,
+      "volume": 424022,
+      "market_cap": 4075600478208,
+      "pe_ratio": 30.3,
+      "pb_ratio": 3.74,
+      "eps": 427.84,
       "dividend_yield": 106.0,
       "roe": 12.89,
       "debt_to_equity": 0.08,
       "week52_high": 17370.0,
       "week52_low": 10985.0,
       "technicals": {
-        "rsi": 37.87,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 35.54,
+        "macd": 52.51,
+        "macd_signal": 52.51,
+        "sma20": 13526.25,
+        "sma50": 12876.66,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 13905.72,
+        "bb_middle": 13526.25,
+        "bb_lower": 13146.78
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -6.98,
-        "sharpe_ratio": NaN,
-        "support": 13231.0,
-        "resistance": 13880.0,
-        "relative_strength": NaN,
+        "risk_score": 5,
+        "beta": 1.08,
+        "atr": 270.71,
+        "volatility_30d": 28.29,
+        "max_drawdown": -8.71,
+        "sharpe_ratio": 0.86,
+        "support": 12963.0,
+        "resistance": 13750.0,
+        "relative_strength": 3.18,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 32.72,
@@ -6448,11 +6448,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 12854.0,
-          "volume": 492029
-        },
         {
           "date": "2026-11-16",
           "close": 12571.0,
@@ -6595,16 +6590,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 253557
+          "close": 13150.0,
+          "volume": 233561
+        },
+        {
+          "date": "2026-12-29",
+          "close": 12963.0,
+          "volume": 424022
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (37.87) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (35.54) and price position relative to SMA50 (12876.66). Technical analysis only — verify with fundamentals.",
+        "target_price": 13611.15,
+        "stop_loss": 12314.85,
         "risk": "Medium"
       }
     },
@@ -6612,43 +6612,43 @@
       "symbol": "NESTLEIND",
       "name": "Nestle India",
       "sector": "FMCG",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1286.0,
-      "high": 1293.4,
-      "low": 1274.0,
-      "volume": 681074,
-      "market_cap": 2494081794048,
-      "pe_ratio": 61.15,
-      "pb_ratio": 43.14,
+      "price": 1288.9,
+      "change": -4.5,
+      "change_pct": -0.35,
+      "open": 1293.4,
+      "high": 1293.9,
+      "low": 1277.1,
+      "volume": 858655,
+      "market_cap": 2485404565504,
+      "pe_ratio": 60.94,
+      "pb_ratio": 42.99,
       "eps": 21.15,
-      "dividend_yield": 94.0,
+      "dividend_yield": 93.0,
       "roe": 79.86,
       "debt_to_equity": 8.04,
       "week52_high": 1553.0,
       "week52_low": 1147.4,
       "technicals": {
-        "rsi": 34.67,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 32.86,
+        "macd": 0.45,
+        "macd_signal": 0.45,
+        "sma20": 1297.3,
+        "sma50": 1273.3,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1319.0,
+        "bb_middle": 1297.3,
+        "bb_lower": 1275.6
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.7,
+        "atr": 23.44,
+        "volatility_30d": 22.12,
         "max_drawdown": -15.63,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.46,
         "support": 1281.5,
-        "resistance": 1323.8,
-        "relative_strength": NaN,
+        "resistance": 1318.1,
+        "relative_strength": -0.56,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 56.74,
@@ -6657,11 +6657,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1263.2,
-          "volume": 867504
-        },
         {
           "date": "2026-11-16",
           "close": 1297.0,
@@ -6804,16 +6799,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 681074
+          "close": 1293.4,
+          "volume": 642378
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1288.9,
+          "volume": 858655
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (34.67) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (32.86) and price position relative to SMA50 (1273.3). Technical analysis only — verify with fundamentals.",
+        "target_price": 1353.35,
+        "stop_loss": 1224.45,
         "risk": "Medium"
       }
     },
@@ -6821,43 +6821,43 @@
       "symbol": "NTPC",
       "name": "NTPC",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 316.0,
-      "high": 319.0,
-      "low": 312.6,
-      "volume": 5733101,
-      "market_cap": 3093236547584,
-      "pe_ratio": 10.7,
-      "pb_ratio": 1.45,
+      "price": 317.0,
+      "change": -2.0,
+      "change_pct": -0.63,
+      "open": 317.0,
+      "high": 317.95,
+      "low": 314.05,
+      "volume": 6121266,
+      "market_cap": 3073843396608,
+      "pe_ratio": 10.64,
+      "pb_ratio": 1.44,
       "eps": 29.8,
-      "dividend_yield": 293.0,
+      "dividend_yield": 290.0,
       "roe": 14.46,
       "debt_to_equity": 126.0,
       "week52_high": 414.4,
       "week52_low": 292.05,
       "technicals": {
-        "rsi": 36.62,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 29.0,
+        "macd": -0.43,
+        "macd_signal": -0.43,
+        "sma20": 320.36,
+        "sma50": 317.22,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 328.07,
+        "bb_middle": 320.36,
+        "bb_lower": 312.65
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.92,
+        "atr": 5.78,
+        "volatility_30d": 22.54,
         "max_drawdown": -7.88,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.68,
         "support": 313.55,
-        "resistance": 335.35,
-        "relative_strength": NaN,
+        "resistance": 328.75,
+        "relative_strength": -1.26,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 29.35,
@@ -6866,11 +6866,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 319.1,
-          "volume": 4877275
-        },
         {
           "date": "2026-11-16",
           "close": 321.25,
@@ -7013,16 +7008,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 5733101
+          "close": 319.0,
+          "volume": 5447857
+        },
+        {
+          "date": "2026-12-29",
+          "close": 317.0,
+          "volume": 6121266
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (36.62) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (29.0) and price position relative to SMA50 (317.22). Technical analysis only — verify with fundamentals.",
+        "target_price": 332.85,
+        "stop_loss": 301.15,
         "risk": "Medium"
       }
     },
@@ -7030,56 +7030,51 @@
       "symbol": "ONGC",
       "name": "ONGC",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
+      "price": 216.0,
+      "change": -1.0,
+      "change_pct": -0.46,
       "open": 216.43,
-      "high": 217.0,
-      "low": 213.0,
-      "volume": 7214241,
-      "market_cap": 2729920692224,
-      "pe_ratio": 5.52,
+      "high": 216.45,
+      "low": 214.07,
+      "volume": 6168914,
+      "market_cap": 2717340401664,
+      "pe_ratio": 5.49,
       "pb_ratio": 0.68,
       "eps": 39.33,
-      "dividend_yield": 981.0,
+      "dividend_yield": 979.0,
       "roe": 12.14,
       "debt_to_equity": 42.22,
       "week52_high": 307.5,
-      "week52_low": 213.0,
+      "week52_low": 214.07,
       "technicals": {
-        "rsi": 41.67,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 42.85,
+        "macd": -1.5,
+        "macd_signal": -1.5,
+        "sma20": 219.47,
+        "sma50": 221.07,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 225.96,
+        "bb_middle": 219.47,
+        "bb_lower": 212.97
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.18,
+        "atr": 2.95,
+        "volatility_30d": 12.36,
         "max_drawdown": -5.5,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -4.01,
         "support": 214.51,
         "resistance": 225.98,
-        "relative_strength": NaN,
+        "relative_strength": -4.78,
         "near_52w_high": false,
-        "near_52w_low": false,
+        "near_52w_low": true,
         "payout_ratio": 33.69,
         "ex_dividend_date": "2026-11-12",
         "next_earnings_date": "2027-02-11",
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 225.0,
-          "volume": 8935063
-        },
         {
           "date": "2026-11-16",
           "close": 226.99,
@@ -7222,16 +7217,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 7214241
+          "close": 217.0,
+          "volume": 6772468
+        },
+        {
+          "date": "2026-12-29",
+          "close": 216.0,
+          "volume": 6168914
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.67) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (42.85) and price position relative to SMA50 (221.07). Technical analysis only — verify with fundamentals.",
+        "target_price": 226.8,
+        "stop_loss": 205.2,
         "risk": "Medium"
       }
     },
@@ -7239,43 +7239,43 @@
       "symbol": "POWERGRID",
       "name": "Power Grid",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 267.2,
-      "high": 269.7,
-      "low": 263.55,
-      "volume": 4605430,
-      "market_cap": 2508373098496,
-      "pe_ratio": 15.48,
-      "pb_ratio": 2.35,
+      "price": 266.7,
+      "change": -3.0,
+      "change_pct": -1.11,
+      "open": 268.1,
+      "high": 268.75,
+      "low": 266.0,
+      "volume": 5501313,
+      "market_cap": 2480471277568,
+      "pe_ratio": 15.31,
+      "pb_ratio": 2.32,
       "eps": 17.42,
-      "dividend_yield": 448.0,
+      "dividend_yield": 278.0,
       "roe": 15.75,
       "debt_to_equity": 145.8,
       "week52_high": 324.95,
       "week52_low": 242.3,
       "technicals": {
-        "rsi": 31.92,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 35.94,
+        "macd": 1.64,
+        "macd_signal": 1.64,
+        "sma20": 266.36,
+        "sma50": 261.31,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 271.25,
+        "bb_middle": 266.36,
+        "bb_lower": 261.47
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -6.57,
-        "sharpe_ratio": NaN,
+        "beta": 0.83,
+        "atr": 4.93,
+        "volatility_30d": 24.23,
+        "max_drawdown": -6.51,
+        "sharpe_ratio": 0.46,
         "support": 261.55,
-        "resistance": 279.75,
-        "relative_strength": NaN,
+        "resistance": 271.55,
+        "relative_strength": 1.78,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 51.66,
@@ -7284,11 +7284,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 257.45,
-          "volume": 4947984
-        },
         {
           "date": "2026-11-16",
           "close": 262.2,
@@ -7431,16 +7426,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 4605430
+          "close": 269.7,
+          "volume": 4236187
+        },
+        {
+          "date": "2026-12-29",
+          "close": 266.7,
+          "volume": 5501313
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (31.92) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (35.94) and price position relative to SMA50 (261.31). Technical analysis only — verify with fundamentals.",
+        "target_price": 280.04,
+        "stop_loss": 253.36,
         "risk": "Medium"
       }
     },
@@ -7448,16 +7448,16 @@
       "symbol": "RELIANCE",
       "name": "Reliance",
       "sector": "Energy",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1228.0,
-      "high": 1237.7,
-      "low": 1220.1,
-      "volume": 7661978,
-      "market_cap": 16650435821568,
-      "pe_ratio": 20.28,
-      "pb_ratio": 1.76,
+      "price": 1221.0,
+      "change": -9.4,
+      "change_pct": -0.76,
+      "open": 1231.0,
+      "high": 1231.0,
+      "low": 1212.8,
+      "volume": 10427872,
+      "market_cap": 16523229921280,
+      "pe_ratio": 20.12,
+      "pb_ratio": 1.75,
       "eps": 60.68,
       "dividend_yield": 49.0,
       "roe": 8.76,
@@ -7465,26 +7465,26 @@
       "week52_high": 1611.8,
       "week52_low": 1152.2,
       "technicals": {
-        "rsi": 51.01,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 56.43,
+        "macd": -23.15,
+        "macd_signal": -23.15,
+        "sma20": 1281.02,
+        "sma50": 1286.54,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1377.01,
+        "bb_middle": 1281.02,
+        "bb_lower": 1185.03
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -11.99,
-        "sharpe_ratio": NaN,
-        "support": 1228.8,
-        "resistance": 1383.4,
-        "relative_strength": NaN,
+        "beta": 1.15,
+        "atr": 22.32,
+        "volatility_30d": 17.73,
+        "max_drawdown": -12.55,
+        "sharpe_ratio": -4.95,
+        "support": 1221.0,
+        "resistance": 1369.1,
+        "relative_strength": -9.14,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 9.89,
@@ -7493,11 +7493,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1339.7,
-          "volume": 13756247
-        },
         {
           "date": "2026-11-16",
           "close": 1344.8,
@@ -7640,16 +7635,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 7661978
+          "close": 1230.4,
+          "volume": 7298496
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1221.0,
+          "volume": 10427872
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (51.01) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (56.43) and price position relative to SMA50 (1286.54). Technical analysis only — verify with fundamentals.",
+        "target_price": 1282.05,
+        "stop_loss": 1159.95,
         "risk": "Medium"
       }
     },
@@ -7657,43 +7657,43 @@
       "symbol": "SBIN",
       "name": "SBI",
       "sector": "Banking",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1090.0,
-      "high": 1101.8,
-      "low": 1083.0,
-      "volume": 6212137,
-      "market_cap": 10170294861824,
-      "pe_ratio": 11.25,
-      "pb_ratio": 1.51,
+      "price": 1085.1,
+      "change": -16.7,
+      "change_pct": -1.52,
+      "open": 1102.4,
+      "high": 1102.4,
+      "low": 1078.0,
+      "volume": 6893704,
+      "market_cap": 10016142655488,
+      "pe_ratio": 11.08,
+      "pb_ratio": 1.49,
       "eps": 97.97,
-      "dividend_yield": 159.0,
+      "dividend_yield": 157.0,
       "roe": 14.67,
       "debt_to_equity": 0.0,
       "week52_high": 1234.7,
       "week52_low": 933.9,
       "technicals": {
-        "rsi": 55.28,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 49.28,
+        "macd": 1.69,
+        "macd_signal": 1.69,
+        "sma20": 1111.21,
+        "sma50": 1067.81,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1153.66,
+        "bb_middle": 1111.21,
+        "bb_lower": 1068.75
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 5,
+        "beta": 0.97,
+        "atr": 23.14,
+        "volatility_30d": 26.54,
         "max_drawdown": -7.82,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -0.27,
         "support": 1074.0,
-        "resistance": 1164.5,
-        "relative_strength": NaN,
+        "resistance": 1141.0,
+        "relative_strength": -0.43,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 17.71,
@@ -7702,11 +7702,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1080.0,
-          "volume": 15886106
-        },
         {
           "date": "2026-11-16",
           "close": 1090.5,
@@ -7849,16 +7844,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 6212137
+          "close": 1101.8,
+          "volume": 6094242
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1085.1,
+          "volume": 6893704
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (55.28) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (49.28) and price position relative to SMA50 (1067.81). Technical analysis only — verify with fundamentals.",
+        "target_price": 1139.36,
+        "stop_loss": 1030.84,
         "risk": "Medium"
       }
     },
@@ -7866,16 +7866,16 @@
       "symbol": "SBILIFE",
       "name": "SBI Life",
       "sector": "Financial Services",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1741.5,
-      "high": 1744.1,
-      "low": 1718.7,
-      "volume": 383944,
-      "market_cap": 1740499845120,
-      "pe_ratio": 65.55,
-      "pb_ratio": 8.48,
+      "price": 1724.5,
+      "change": -10.0,
+      "change_pct": -0.58,
+      "open": 1739.0,
+      "high": 1744.3,
+      "low": 1712.6,
+      "volume": 391634,
+      "market_cap": 1730465234944,
+      "pe_ratio": 65.17,
+      "pb_ratio": 8.43,
       "eps": 26.46,
       "dividend_yield": 16.0,
       "roe": 13.68,
@@ -7883,26 +7883,26 @@
       "week52_high": 2132.0,
       "week52_low": 1607.7,
       "technicals": {
-        "rsi": 34.91,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 36.42,
+        "macd": -12.98,
+        "macd_signal": -12.98,
+        "sma20": 1796.78,
+        "sma50": 1761.46,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1879.12,
+        "bb_middle": 1796.78,
+        "bb_lower": 1714.44
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -7.82,
-        "sharpe_ratio": NaN,
-        "support": 1739.5,
-        "resistance": 1887.0,
-        "relative_strength": NaN,
+        "beta": 0.77,
+        "atr": 38.74,
+        "volatility_30d": 17.86,
+        "max_drawdown": -8.61,
+        "sharpe_ratio": -3.29,
+        "support": 1724.5,
+        "resistance": 1885.0,
+        "relative_strength": -5.58,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 10.2,
@@ -7911,11 +7911,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1789.9,
-          "volume": 528231
-        },
         {
           "date": "2026-11-16",
           "close": 1827.7,
@@ -8058,16 +8053,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 383944
+          "close": 1734.5,
+          "volume": 368917
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1724.5,
+          "volume": 391634
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (34.91) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (36.42) and price position relative to SMA50 (1761.46). Technical analysis only — verify with fundamentals.",
+        "target_price": 1810.73,
+        "stop_loss": 1638.27,
         "risk": "Medium"
       }
     },
@@ -8075,43 +8075,43 @@
       "symbol": "SHRIRAMFIN",
       "name": "Shriram Finance",
       "sector": "Financial Services",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 873.0,
-      "high": 876.1,
-      "low": 857.6,
-      "volume": 4305686,
-      "market_cap": 2028428722176,
-      "pe_ratio": 14.37,
-      "pb_ratio": 1.82,
+      "price": 852.6,
+      "change": -9.4,
+      "change_pct": -1.09,
+      "open": 862.3,
+      "high": 865.0,
+      "low": 846.9,
+      "volume": 4280575,
+      "market_cap": 2006308880384,
+      "pe_ratio": 14.21,
+      "pb_ratio": 1.8,
       "eps": 60.0,
-      "dividend_yield": 143.0,
+      "dividend_yield": 145.0,
       "roe": 14.75,
       "debt_to_equity": 146.07,
       "week52_high": 1153.7,
       "week52_low": 810.1,
       "technicals": {
-        "rsi": 41.37,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 39.1,
+        "macd": -19.05,
+        "macd_signal": -19.05,
+        "sma20": 892.57,
+        "sma50": 911.86,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 932.67,
+        "bb_middle": 892.57,
+        "bb_lower": 852.48
       },
       "risk_metrics": {
         "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 1.3,
+        "atr": 21.33,
+        "volatility_30d": 22.26,
         "max_drawdown": -16.64,
-        "sharpe_ratio": NaN,
-        "support": 866.9,
-        "resistance": 939.4,
-        "relative_strength": NaN,
+        "sharpe_ratio": -5.53,
+        "support": 852.6,
+        "resistance": 920.9,
+        "relative_strength": -12.79,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 18.0,
@@ -8120,11 +8120,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 970.0,
-          "volume": 6333095
-        },
         {
           "date": "2026-11-16",
           "close": 978.4,
@@ -8267,16 +8262,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 4305686
+          "close": 862.0,
+          "volume": 4184137
+        },
+        {
+          "date": "2026-12-29",
+          "close": 852.6,
+          "volume": 4280575
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.37) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (39.1) and price position relative to SMA50 (911.86). Technical analysis only — verify with fundamentals.",
+        "target_price": 895.23,
+        "stop_loss": 809.97,
         "risk": "Medium"
       }
     },
@@ -8284,44 +8284,44 @@
       "symbol": "SUNPHARMA",
       "name": "Sun Pharma",
       "sector": "Pharma",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 2138.0,
-      "high": 2160.0,
-      "low": 2128.7,
-      "volume": 1601560,
-      "market_cap": 5156170629120,
-      "pe_ratio": 47.02,
-      "pb_ratio": 5.77,
+      "price": 2167.5,
+      "change": 18.5,
+      "change_pct": 0.86,
+      "open": 2154.4,
+      "high": 2177.0,
+      "low": 2149.1,
+      "volume": 2863671,
+      "market_cap": 5200558424064,
+      "pe_ratio": 47.43,
+      "pb_ratio": 5.82,
       "eps": 45.7,
-      "dividend_yield": 75.0,
+      "dividend_yield": 74.0,
       "roe": 13.1,
       "debt_to_equity": 3.62,
       "week52_high": 2182.2,
       "week52_low": 1583.7,
       "technicals": {
-        "rsi": 31.36,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 23.92,
+        "macd": 77.13,
+        "macd_signal": 77.13,
+        "sma20": 2023.68,
+        "sma50": 1905.85,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2245.46,
+        "bb_middle": 2023.68,
+        "bb_lower": 1801.9
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 7,
+        "beta": 0.75,
+        "atr": 43.76,
+        "volatility_30d": 26.4,
         "max_drawdown": -6.7,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 4.76,
         "support": 1872.4,
         "resistance": 2170.8,
-        "relative_strength": NaN,
-        "near_52w_high": false,
+        "relative_strength": 16.13,
+        "near_52w_high": true,
         "near_52w_low": false,
         "payout_ratio": 35.01,
         "ex_dividend_date": "2026-07-07",
@@ -8329,11 +8329,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1880.0,
-          "volume": 2037762
-        },
         {
           "date": "2026-11-16",
           "close": 1867.5,
@@ -8476,16 +8471,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1601560
+          "close": 2149.0,
+          "volume": 1601578
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2167.5,
+          "volume": 2863671
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (31.36) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (23.92) and price position relative to SMA50 (1905.85). Technical analysis only — verify with fundamentals.",
+        "target_price": 2275.88,
+        "stop_loss": 2059.12,
         "risk": "Medium"
       }
     },
@@ -8493,43 +8493,43 @@
       "symbol": "TATACONSUM",
       "name": "Tata Consumer",
       "sector": "FMCG",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 1140.0,
-      "high": 1140.0,
-      "low": 1114.0,
-      "volume": 787920,
-      "market_cap": 1113229099008,
-      "pe_ratio": 65.51,
-      "pb_ratio": 5.03,
+      "price": 1095.8,
+      "change": -29.0,
+      "change_pct": -2.58,
+      "open": 1105.0,
+      "high": 1105.0,
+      "low": 1063.0,
+      "volume": 4279538,
+      "market_cap": 1084527411200,
+      "pe_ratio": 63.82,
+      "pb_ratio": 4.9,
       "eps": 17.17,
-      "dividend_yield": 88.0,
+      "dividend_yield": 89.0,
       "roe": 7.59,
       "debt_to_equity": 10.77,
       "week52_high": 1282.7,
       "week52_low": 916.0,
       "technicals": {
-        "rsi": 52.2,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 51.02,
+        "macd": 8.58,
+        "macd_signal": 8.58,
+        "sma20": 1138.53,
+        "sma50": 1093.42,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 1172.09,
+        "bb_middle": 1138.53,
+        "bb_lower": 1104.96
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -6.22,
-        "sharpe_ratio": NaN,
-        "support": 1112.0,
+        "risk_score": 5,
+        "beta": 0.57,
+        "atr": 29.3,
+        "volatility_30d": 29.43,
+        "max_drawdown": -7.59,
+        "sharpe_ratio": -0.7,
+        "support": 1095.8,
         "resistance": 1166.2,
-        "relative_strength": NaN,
+        "relative_strength": -1.88,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 58.24,
@@ -8538,11 +8538,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 1079.0,
-          "volume": 691300
-        },
         {
           "date": "2026-11-16",
           "close": 1117.5,
@@ -8685,16 +8680,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 787920
+          "close": 1124.8,
+          "volume": 764953
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1095.8,
+          "volume": 4279538
         }
       ],
       "ai": {
-        "signal": "Hold",
+        "signal": "Buy",
         "confidence": "Low",
-        "reasoning": "Based on RSI (52.2) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (51.02) and price position relative to SMA50 (1093.42). Technical analysis only — verify with fundamentals.",
+        "target_price": 1150.59,
+        "stop_loss": 1041.01,
         "risk": "Medium"
       }
     },
@@ -8702,14 +8702,14 @@
       "symbol": "TMPV",
       "name": "Tata Motors PV",
       "sector": "Auto",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 248.5,
-      "high": 250.3,
-      "low": 246.95,
-      "volume": 6526520,
-      "market_cap": 919288020992,
+      "price": 247.3,
+      "change": -2.3,
+      "change_pct": -0.92,
+      "open": 248.05,
+      "high": 250.65,
+      "low": 244.45,
+      "volume": 9720314,
+      "market_cap": 910817034240,
       "pe_ratio": 0.0,
       "pb_ratio": 0.87,
       "eps": -6.68,
@@ -8717,41 +8717,36 @@
       "roe": -1.88,
       "debt_to_equity": 77.74,
       "week52_high": 408.0,
-      "week52_low": 246.8,
+      "week52_low": 244.45,
       "technicals": {
-        "rsi": 46.85,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 45.7,
+        "macd": -5.15,
+        "macd_signal": -5.15,
+        "sma20": 257.72,
+        "sma50": 266.69,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 269.61,
+        "bb_middle": 257.72,
+        "bb_lower": 245.83
       },
       "risk_metrics": {
-        "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -16.54,
-        "sharpe_ratio": NaN,
-        "support": 249.75,
+        "risk_score": 7,
+        "beta": 1.22,
+        "atr": 6.4,
+        "volatility_30d": 36.63,
+        "max_drawdown": -17.36,
+        "sharpe_ratio": -1.94,
+        "support": 247.3,
         "resistance": 269.85,
-        "relative_strength": NaN,
+        "relative_strength": -5.69,
         "near_52w_high": false,
-        "near_52w_low": false,
+        "near_52w_low": true,
         "payout_ratio": 30.23,
         "ex_dividend_date": "2026-06-19",
         "next_earnings_date": "2027-02-04",
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 287.4,
-          "volume": 9462724
-        },
         {
           "date": "2026-11-16",
           "close": 262.4,
@@ -8894,16 +8889,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 6526520
+          "close": 249.6,
+          "volume": 6349067
+        },
+        {
+          "date": "2026-12-29",
+          "close": 247.3,
+          "volume": 9720314
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (46.85) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (45.7) and price position relative to SMA50 (266.69). Technical analysis only — verify with fundamentals.",
+        "target_price": 259.67,
+        "stop_loss": 234.94,
         "risk": "Medium"
       }
     },
@@ -8911,56 +8911,51 @@
       "symbol": "TATASTEEL",
       "name": "Tata Steel",
       "sector": "Metals",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 158.41,
-      "high": 158.59,
-      "low": 156.8,
-      "volume": 11456326,
-      "market_cap": 1977535430656,
-      "pe_ratio": 17.05,
-      "pb_ratio": 1.91,
+      "price": 157.95,
+      "change": -0.61,
+      "change_pct": -0.38,
+      "open": 158.95,
+      "high": 159.06,
+      "low": 156.85,
+      "volume": 16917551,
+      "market_cap": 1969927487488,
+      "pe_ratio": 16.98,
+      "pb_ratio": 1.9,
       "eps": 9.3,
-      "dividend_yield": 253.0,
+      "dividend_yield": 252.0,
       "roe": 11.69,
       "debt_to_equity": 96.86,
       "week52_high": 224.4,
       "week52_low": 156.7,
       "technicals": {
-        "rsi": 29.61,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 24.04,
+        "macd": -3.19,
+        "macd_signal": -3.19,
+        "sma20": 161.29,
+        "sma50": 169.6,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 165.04,
+        "bb_middle": 161.29,
+        "bb_lower": 157.53
       },
       "risk_metrics": {
-        "risk_score": 6,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -16.31,
-        "sharpe_ratio": NaN,
-        "support": 158.41,
-        "resistance": 165.75,
-        "relative_strength": NaN,
+        "risk_score": 9,
+        "beta": 1.07,
+        "atr": 2.42,
+        "volatility_30d": 29.44,
+        "max_drawdown": -16.55,
+        "sharpe_ratio": -4.28,
+        "support": 157.95,
+        "resistance": 165.6,
+        "relative_strength": -13.27,
         "near_52w_high": false,
-        "near_52w_low": false,
+        "near_52w_low": true,
         "payout_ratio": 43.01,
         "ex_dividend_date": "2026-06-12",
         "next_earnings_date": "2027-01-28",
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 186.68,
-          "volume": 13050423
-        },
         {
           "date": "2026-11-16",
           "close": 182.26,
@@ -9103,16 +9098,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 11456326
+          "close": 158.56,
+          "volume": 10813236
+        },
+        {
+          "date": "2026-12-29",
+          "close": 157.95,
+          "volume": 16917551
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (29.61) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (24.04) and price position relative to SMA50 (169.6). Technical analysis only — verify with fundamentals.",
+        "target_price": 165.85,
+        "stop_loss": 150.05,
         "risk": "Medium"
       }
     },
@@ -9120,43 +9120,43 @@
       "symbol": "TCS",
       "name": "TCS",
       "sector": "IT",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 2472.0,
-      "high": 2492.4,
-      "low": 2448.0,
-      "volume": 1329367,
+      "price": 2470.7,
+      "change": -21.7,
+      "change_pct": -0.87,
+      "open": 2475.0,
+      "high": 2496.0,
+      "low": 2444.9,
+      "volume": 2295745,
       "market_cap": 0,
-      "pe_ratio": 17.47,
-      "pb_ratio": 7.58,
+      "pe_ratio": 17.32,
+      "pb_ratio": 7.51,
       "eps": 142.66,
-      "dividend_yield": 194.0,
+      "dividend_yield": 193.0,
       "roe": 45.57,
       "debt_to_equity": 9.83,
       "week52_high": 3350.0,
       "week52_low": 1976.8,
       "technicals": {
-        "rsi": 82.16,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 88.81,
+        "macd": 0.77,
+        "macd_signal": 0.77,
+        "sma20": 2568.06,
+        "sma50": 2512.08,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 2714.1,
+        "bb_middle": 2568.06,
+        "bb_lower": 2422.01
       },
       "risk_metrics": {
-        "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -8.1,
-        "sharpe_ratio": NaN,
-        "support": 2474.9,
+        "risk_score": 6,
+        "beta": 0.77,
+        "atr": 61.47,
+        "volatility_30d": 32.23,
+        "max_drawdown": -8.25,
+        "sharpe_ratio": 0.68,
+        "support": 2470.7,
         "resistance": 2693.0,
-        "relative_strength": NaN,
+        "relative_strength": 2.8,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 45.57,
@@ -9165,11 +9165,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 2407.5,
-          "volume": 3344738
-        },
         {
           "date": "2026-11-16",
           "close": 2405.0,
@@ -9312,16 +9307,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 1329367
+          "close": 2492.4,
+          "volume": 1247707
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2470.7,
+          "volume": 2295745
         }
       ],
       "ai": {
         "signal": "Sell",
         "confidence": "Medium",
-        "reasoning": "Based on RSI (82.16) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (88.81) and price position relative to SMA50 (2512.08). Technical analysis only — verify with fundamentals.",
+        "target_price": 2594.24,
+        "stop_loss": 2347.16,
         "risk": "Medium"
       }
     },
@@ -9329,43 +9329,43 @@
       "symbol": "TECHM",
       "name": "Tech Mahindra",
       "sector": "IT",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 894.3,
-      "high": 904.2,
-      "low": 884.2,
-      "volume": 4026835,
-      "market_cap": 1688209326080,
-      "pe_ratio": 29.06,
-      "pb_ratio": 5.4,
+      "price": 905.3,
+      "change": 1.1,
+      "change_pct": 0.12,
+      "open": 903.15,
+      "high": 905.95,
+      "low": 891.25,
+      "volume": 2195531,
+      "market_cap": 1690263093248,
+      "pe_ratio": 29.1,
+      "pb_ratio": 5.41,
       "eps": 31.11,
-      "dividend_yield": 286.0,
+      "dividend_yield": 282.0,
       "roe": 19.19,
       "debt_to_equity": 7.25,
       "week52_high": 978.9,
       "week52_low": 652.05,
       "technicals": {
-        "rsi": 73.79,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 81.07,
+        "macd": 5.18,
+        "macd_signal": 5.18,
+        "sma20": 935.0,
+        "sma50": 909.94,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 983.04,
+        "bb_middle": 935.0,
+        "bb_lower": 886.97
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 6,
+        "beta": 1.02,
+        "atr": 25.64,
+        "volatility_30d": 33.71,
         "max_drawdown": -7.51,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 0.46,
         "support": 890.7,
         "resistance": 963.05,
-        "relative_strength": NaN,
+        "relative_strength": 1.99,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 81.97,
@@ -9374,11 +9374,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 882.0,
-          "volume": 2664298
-        },
         {
           "date": "2026-11-16",
           "close": 888.2,
@@ -9521,16 +9516,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 4026835
+          "close": 904.2,
+          "volume": 3933415
+        },
+        {
+          "date": "2026-12-29",
+          "close": 905.3,
+          "volume": 2195531
         }
       ],
       "ai": {
         "signal": "Sell",
         "confidence": "Medium",
-        "reasoning": "Based on RSI (73.79) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (81.07) and price position relative to SMA50 (909.94). Technical analysis only — verify with fundamentals.",
+        "target_price": 950.56,
+        "stop_loss": 860.03,
         "risk": "Medium"
       }
     },
@@ -9538,16 +9538,16 @@
       "symbol": "TITAN",
       "name": "Titan",
       "sector": "Others",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 4795.0,
-      "high": 4797.8,
-      "low": 4726.0,
-      "volume": 402921,
-      "market_cap": 4251911716864,
-      "pe_ratio": 60.48,
-      "pb_ratio": 23.29,
+      "price": 4772.0,
+      "change": -19.9,
+      "change_pct": -0.42,
+      "open": 4771.0,
+      "high": 4785.0,
+      "low": 4743.0,
+      "volume": 438250,
+      "market_cap": 4234254483456,
+      "pe_ratio": 60.23,
+      "pb_ratio": 23.19,
       "eps": 79.23,
       "dividend_yield": 31.0,
       "roe": 45.27,
@@ -9555,26 +9555,26 @@
       "week52_high": 5186.7,
       "week52_low": 3825.0,
       "technicals": {
-        "rsi": 25.97,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 29.61,
+        "macd": 29.36,
+        "macd_signal": 29.36,
+        "sma20": 4737.92,
+        "sma50": 4671.08,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 4891.89,
+        "bb_middle": 4737.92,
+        "bb_lower": 4583.94
       },
       "risk_metrics": {
         "risk_score": 7,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -10.79,
-        "sharpe_ratio": NaN,
+        "beta": 0.74,
+        "atr": 101.18,
+        "volatility_30d": 24.97,
+        "max_drawdown": -8.59,
+        "sharpe_ratio": -1.12,
         "support": 4575.0,
         "resistance": 4845.0,
-        "relative_strength": NaN,
+        "relative_strength": -2.75,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 18.93,
@@ -9583,11 +9583,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 4844.9,
-          "volume": 624040
-        },
         {
           "date": "2026-11-16",
           "close": 4910.0,
@@ -9730,16 +9725,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 402921
+          "close": 4791.9,
+          "volume": 381807
+        },
+        {
+          "date": "2026-12-29",
+          "close": 4772.0,
+          "volume": 438250
         }
       ],
       "ai": {
-        "signal": "Hold",
-        "confidence": "Low",
-        "reasoning": "Based on RSI (25.97) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Medium",
+        "reasoning": "Based on RSI (29.61) and price position relative to SMA50 (4671.08). Technical analysis only — verify with fundamentals.",
+        "target_price": 5010.6,
+        "stop_loss": 4533.4,
         "risk": "Medium"
       }
     },
@@ -9747,16 +9747,16 @@
       "symbol": "TRENT",
       "name": "Trent",
       "sector": "Others",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 3200.0,
-      "high": 3217.5,
-      "low": 3183.2,
-      "volume": 677629,
-      "market_cap": 1712208871424,
-      "pe_ratio": 90.32,
-      "pb_ratio": 22.03,
+      "price": 3264.0,
+      "change": 53.0,
+      "change_pct": 1.65,
+      "open": 3211.0,
+      "high": 3264.0,
+      "low": 3201.5,
+      "volume": 852605,
+      "market_cap": 1740470222848,
+      "pe_ratio": 91.81,
+      "pb_ratio": 22.39,
       "eps": 35.55,
       "dividend_yield": 12.0,
       "roe": 27.06,
@@ -9764,26 +9764,26 @@
       "week52_high": 4319.9,
       "week52_low": 2183.67,
       "technicals": {
-        "rsi": 70.25,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 63.05,
+        "macd": 14.32,
+        "macd_signal": 14.32,
+        "sma20": 3262.66,
+        "sma50": 3142.67,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 3424.04,
+        "bb_middle": 3262.66,
+        "bb_lower": 3101.28
       },
       "risk_metrics": {
         "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "beta": 0.66,
+        "atr": 80.84,
+        "volatility_30d": 23.42,
         "max_drawdown": -8.71,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": 0.53,
         "support": 3155.3,
         "resistance": 3450.0,
-        "relative_strength": NaN,
+        "relative_strength": 1.95,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 11.25,
@@ -9792,11 +9792,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 3165.2,
-          "volume": 585905
-        },
         {
           "date": "2026-11-16",
           "close": 3203.7,
@@ -9939,16 +9934,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 677629
+          "close": 3211.0,
+          "volume": 658482
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3264.0,
+          "volume": 852605
         }
       ],
       "ai": {
-        "signal": "Sell",
-        "confidence": "Medium",
-        "reasoning": "Based on RSI (70.25) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "signal": "Buy",
+        "confidence": "Low",
+        "reasoning": "Based on RSI (63.05) and price position relative to SMA50 (3142.67). Technical analysis only — verify with fundamentals.",
+        "target_price": 3427.2,
+        "stop_loss": 3100.8,
         "risk": "Medium"
       }
     },
@@ -9956,16 +9956,16 @@
       "symbol": "ULTRACEMCO",
       "name": "UltraTech Cement",
       "sector": "Infrastructure",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 11797.0,
-      "high": 11823.0,
-      "low": 11703.0,
-      "volume": 132483,
-      "market_cap": 3476725956608,
-      "pe_ratio": 39.98,
-      "pb_ratio": 4.73,
+      "price": 11715.0,
+      "change": -108.0,
+      "change_pct": -0.91,
+      "open": 11775.0,
+      "high": 11797.0,
+      "low": 11611.0,
+      "volume": 164939,
+      "market_cap": 3444966948864,
+      "pe_ratio": 39.62,
+      "pb_ratio": 4.68,
       "eps": 295.72,
       "dividend_yield": 203.0,
       "roe": 11.5,
@@ -9973,26 +9973,26 @@
       "week52_high": 13110.0,
       "week52_low": 10325.0,
       "technicals": {
-        "rsi": 41.4,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 50.46,
+        "macd": -71.01,
+        "macd_signal": -71.01,
+        "sma20": 12075.8,
+        "sma50": 11943.84,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 12528.53,
+        "bb_middle": 12075.8,
+        "bb_lower": 11623.07
       },
       "risk_metrics": {
         "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -8.88,
-        "sharpe_ratio": NaN,
-        "support": 11790.0,
-        "resistance": 12817.0,
-        "relative_strength": NaN,
+        "beta": 1.19,
+        "atr": 231.07,
+        "volatility_30d": 22.56,
+        "max_drawdown": -9.46,
+        "sharpe_ratio": -1.96,
+        "support": 11715.0,
+        "resistance": 12606.0,
+        "relative_strength": -4.46,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 80.25,
@@ -10001,11 +10001,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 12100.0,
-          "volume": 171017
-        },
         {
           "date": "2026-11-16",
           "close": 12270.0,
@@ -10148,16 +10143,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 132483
+          "close": 11823.0,
+          "volume": 128285
+        },
+        {
+          "date": "2026-12-29",
+          "close": 11715.0,
+          "volume": 164939
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (41.4) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (50.46) and price position relative to SMA50 (11943.84). Technical analysis only — verify with fundamentals.",
+        "target_price": 12300.75,
+        "stop_loss": 11129.25,
         "risk": "Medium"
       }
     },
@@ -10165,43 +10165,43 @@
       "symbol": "WIPRO",
       "name": "Wipro",
       "sector": "IT",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 181.94,
-      "high": 183.29,
-      "low": 181.03,
-      "volume": 4034127,
-      "market_cap": 1813050294272,
+      "price": 183.18,
+      "change": -0.06,
+      "change_pct": -0.03,
+      "open": 182.6,
+      "high": 183.3,
+      "low": 181.42,
+      "volume": 4763578,
+      "market_cap": 1812456538112,
       "pe_ratio": 14.39,
       "pb_ratio": 2.28,
       "eps": 12.73,
-      "dividend_yield": 439.0,
+      "dividend_yield": 437.0,
       "roe": 15.94,
       "debt_to_equity": 27.75,
       "week52_high": 272.5,
       "week52_low": 156.79,
       "technicals": {
-        "rsi": 73.55,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 85.23,
+        "macd": -1.6,
+        "macd_signal": -1.6,
+        "sma20": 192.41,
+        "sma50": 191.54,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 205.28,
+        "bb_middle": 192.41,
+        "bb_lower": 179.53
       },
       "risk_metrics": {
-        "risk_score": 4,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
+        "risk_score": 6,
+        "beta": 0.73,
+        "atr": 4.47,
+        "volatility_30d": 26.06,
         "max_drawdown": -10.85,
-        "sharpe_ratio": NaN,
+        "sharpe_ratio": -1.92,
         "support": 182.13,
         "resistance": 204.29,
-        "relative_strength": NaN,
+        "relative_strength": -5.29,
         "near_52w_high": false,
         "near_52w_low": false,
         "payout_ratio": 62.84,
@@ -10210,11 +10210,6 @@
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 194.6,
-          "volume": 4918972
-        },
         {
           "date": "2026-11-16",
           "close": 193.54,
@@ -10357,16 +10352,21 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 4034127
+          "close": 183.24,
+          "volume": 3716968
+        },
+        {
+          "date": "2026-12-29",
+          "close": 183.18,
+          "volume": 4763578
         }
       ],
       "ai": {
         "signal": "Sell",
         "confidence": "Medium",
-        "reasoning": "Based on RSI (73.55) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (85.23) and price position relative to SMA50 (191.54). Technical analysis only — verify with fundamentals.",
+        "target_price": 192.34,
+        "stop_loss": 174.02,
         "risk": "Medium"
       }
     },
@@ -10374,56 +10374,51 @@
       "symbol": "BRITANNIA",
       "name": "Britannia",
       "sector": "FMCG",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "open": 4686.0,
-      "high": 4691.2,
-      "low": 4609.8,
-      "volume": 231841,
-      "market_cap": 1117628792832,
-      "pe_ratio": 41.85,
-      "pb_ratio": 26.3,
+      "price": 4713.8,
+      "change": 73.8,
+      "change_pct": 1.59,
+      "open": 4640.0,
+      "high": 4716.6,
+      "low": 4601.4,
+      "volume": 378342,
+      "market_cap": 1135404908544,
+      "pe_ratio": 42.52,
+      "pb_ratio": 26.72,
       "eps": 110.87,
-      "dividend_yield": 193.0,
+      "dividend_yield": 195.0,
       "roe": 66.66,
       "debt_to_equity": 61.04,
       "week52_high": 6271.0,
       "week52_low": 4499.9,
       "technicals": {
-        "rsi": 38.38,
-        "macd": NaN,
-        "macd_signal": NaN,
-        "sma20": NaN,
-        "sma50": NaN,
+        "rsi": 41.04,
+        "macd": -41.07,
+        "macd_signal": -41.07,
+        "sma20": 4855.99,
+        "sma50": 4815.37,
         "sma200": null,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN
+        "bb_upper": 5046.01,
+        "bb_middle": 4855.99,
+        "bb_lower": 4665.97
       },
       "risk_metrics": {
-        "risk_score": 5,
-        "beta": NaN,
-        "atr": NaN,
-        "volatility_30d": NaN,
-        "max_drawdown": -9.52,
-        "sharpe_ratio": NaN,
-        "support": 4691.6,
+        "risk_score": 6,
+        "beta": 0.71,
+        "atr": 96.3,
+        "volatility_30d": 27.3,
+        "max_drawdown": -10.51,
+        "sharpe_ratio": -0.36,
+        "support": 4640.0,
         "resistance": 5007.6,
-        "relative_strength": NaN,
+        "relative_strength": -0.78,
         "near_52w_high": false,
-        "near_52w_low": false,
+        "near_52w_low": true,
         "payout_ratio": 81.63,
         "ex_dividend_date": "2026-07-31",
         "next_earnings_date": "2027-02-09",
         "earnings_soon": false
       },
       "price_history": [
-        {
-          "date": "2026-11-13",
-          "close": 4750.5,
-          "volume": 166179
-        },
         {
           "date": "2026-11-16",
           "close": 4754.0,
@@ -10566,25 +10561,30 @@
         },
         {
           "date": "2026-12-28",
-          "close": NaN,
-          "volume": 231841
+          "close": 4640.0,
+          "volume": 226713
+        },
+        {
+          "date": "2026-12-29",
+          "close": 4713.8,
+          "volume": 378342
         }
       ],
       "ai": {
         "signal": "Hold",
         "confidence": "Low",
-        "reasoning": "Based on RSI (38.38) and price position relative to SMA50 (nan). Technical analysis only — verify with fundamentals.",
-        "target_price": NaN,
-        "stop_loss": NaN,
+        "reasoning": "Based on RSI (41.04) and price position relative to SMA50 (4815.37). Technical analysis only — verify with fundamentals.",
+        "target_price": 4949.49,
+        "stop_loss": 4478.11,
         "risk": "Medium"
       }
     }
   ],
   "market_news": [
     {
-      "title": "India's decade-long stock winning streak at risk as AI hedge fades",
-      "date": "2026-12-28",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTlBMVNKbmtZOFVLb010bkdtRXlaNGdOMEFxUmhueXBpejl5VUtCR2Y5MDBzNTlWZXJheW83U29GbkplalE2SndobXh4RW5pQXZUVU1GQkZXWklhMXM3S3F6RzVnMFRVY3hOa0ZDbUp4QWpXRFp2OEtNclBYbFJ5bTFSdElHOG1aRXhGQlNEU0xkNEdOZDV4R0Z0Vm5uLW1DS3YwWFJRWnJPdzRhRFh0eVFWQkpLeFFJRnJUaDMzSTgtMEtJMzdkY20yMGxSd9IB0wFBVV95cUxQdGFMeTJNLURxMTI4OFY2N3dYbTE0c3dJazNQbk5XeGFRSXA0WUk1ZlJUTmRyVXdDeTVrUGRfX1lTUi05X1dJZnpjREdLUUd5ZGFMOE1UQ2lVWGxaZXBPSjJwUWhJWUVZaG9FaDlvMVU3enh2ZTBRV19xdzdjUFg1VU43STlZVlJ6S2haT0JiVDVjcTZpdk9lcjBjMEhDWllVSTc1eWRuUjVVTDNYNktKSnJRM2RXRmtBQUhNNXdwRDBSRVBpUFJYMXJxN01pcDJXZjhz?oc=5"
+      "title": "Indian Stocks: 10 Of 11 Headwinds Have Turned Into Tailwinds, But One Risk Could Spoil The Rally",
+      "date": "2026-12-29",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNLTJUR3NFbEhMeEVGMVJHWFRjaUhZYWFUXzUzNTlKRW5XVjhHWGwySzlSNVpIbHY3Mk9RMklvMERSQXh3U0lYMmdnWXdic2lBLUgxVUhSbldnWjdjMk5SV3V5VzA2cWJQdXVCYUhVSElJRXlmNE5PYTNfQUxuVndDa2tVUTJmY0dYbTloVS1TR1VLUlY0OVE2d1g4RVk2WlFFZ3lua29iSS0zanRRU2l4U2tUaTdhN3V6OHdoMU83ZFcwQ1BQQnU4eXNidWZHQk5vcGRuTUZ3VllHbDVWMXNZMkVqRXI3ZWlTaGRTbTlHLVpEWTQteko3T01Gc0dkaU0tZXRJUklEVHlGTF84V29ZVVp0NFdaQlhpUHFSYtIBpAJBVV95cUxPRTMyNXNKU1M0MHlLeTNDdHNXYjZ2eGwwU1QyaE5fQ3U4NWVuODFZR0ZQWnVhQVd6UlR0a1QwNmlzQ1R4dXlHc2c2OXpjUjNoMFU4ckdheWRLeTF3MldyVnJiMDFMUUtJN2hMU0hkbDdxM2JkWmxISlZhMXZVYXRRdVFJVnRQYW1xdWIyV3BEMGh0NHp1MkZxUW5iek12MWYtMlpYUVYzN2xEYkljT0JFS1p6VUdKVW4zcnkwbURFcTJXYUg4THZnR2VSb1k1Qm9KT29Eamx0T1ItWXZZT1laTXpCUWREVV9zV2FoWkd0NzNLWmxQQjRzRkpVdm1vcWlkTThMaWhITmlBUUhiZEtlcnI0N3JEUXhsOFNMZzQ5b2s4cFNq?oc=5"
     },
     {
       "title": "Is Stock Market Open Today? BSE, NSE Closed on Christmas, 25 December; Check When Trading Will Resume",
@@ -10592,14 +10592,14 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHdsQU9tblZ4WTBITkZyZW5zdkhvbTJLRzdpcENuVXUzUTV4MU9rN0p3ZE54bTVRZFBOa0VWV1huZ2NRUl80ak9reThxdEc0UWRfODFCQVQ2cnRjVGtzUUdMd2liRVFUMjZ4YnZLZF84M0k?oc=5"
     },
     {
+      "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+      "date": "2026-12-28",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTlBMVNKbmtZOFVLb010bkdtRXlaNGdOMEFxUmhueXBpejl5VUtCR2Y5MDBzNTlWZXJheW83U29GbkplalE2SndobXh4RW5pQXZUVU1GQkZXWklhMXM3S3F6RzVnMFRVY3hOa0ZDbUp4QWpXRFp2OEtNclBYbFJ5bTFSdElHOG1aRXhGQlNEU0xkNEdOZDV4R0Z0Vm5uLW1DS3YwWFJRWnJPdzRhRFh0eVFWQkpLeFFJRnJUaDMzSTgtMEtJMzdkY20yMGxSd9IB0wFBVV95cUxQdGFMeTJNLURxMTI4OFY2N3dYbTE0c3dJazNQbk5XeGFRSXA0WUk1ZlJUTmRyVXdDeTVrUGRfX1lTUi05X1dJZnpjREdLUUd5ZGFMOE1UQ2lVWGxaZXBPSjJwUWhJWUVZaG9FaDlvMVU3enh2ZTBRV19xdzdjUFg1VU43STlZVlJ6S2haT0JiVDVjcTZpdk9lcjBjMEhDWllVSTc1eWRuUjVVTDNYNktKSnJRM2RXRmtBQUhNNXdwRDBSRVBpUFJYMXJxN01pcDJXZjhz?oc=5"
+    },
+    {
       "title": "Stock Market Live Today: Sensex & Nifty Live Updates, Share Market News And Latest Trends",
       "date": "2026-12-24",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zSUlXeWQtdS1ndHkyZjQtbkIxQ05yUjkwXzJqZnZxd2xIUUQxVlZmU1FzOUJnRlpYMWZ0QUpaNmRXaWp4alNkM19n?oc=5"
-    },
-    {
-      "title": "FACTBOX India stocks roar back as foreign cash, earnings revive Nifty",
-      "date": "2026-11-30",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5"
     },
     {
       "title": "India's Nifty 50 turns positive for 2026 after best month in over six years",
@@ -10612,9 +10612,9 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjNzeFpJV2tDZUlhN19jRzc4UDQ2NUJ2eWNvdnBjdW1Bam5YdE9HUGhfLUZ3Z3FMOVpQMFdId2Z4SlBlMll2Z2dYVXZqamZYdjRMazg3NnZfbzA0WHFNMVNLY0VqQ0dwMkI5RDB2S1ZrNFNGWWpnQmdjUXE2cjcwem9KVzVPYzJMWm5ycGVJaTFWTGRTX3g3T1JIbVAwb3pFUGFXVHBmMWIxdGhOWUtIQm1hWnZsbUhHMVE?oc=5"
     },
     {
-      "title": "Indian benchmark shares post longest weekly losing run in 25 years",
-      "date": "2026-10-01",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2lpSGdlN0dhOTM3eUw3MlQtN183dHZydW95WXVWM2MyTEFaeTlvRUllR29aLWJxT3dvdVNmNlpzTGVldkpIMFNScVVhVEJ5TTU5TDhoVTZZWlpXbENCUHlKMWx3MmJ4bWkyU1E1OGF6Sk9YakxYcHRyM0tWdnlrX0NpQktmLU90VkRRVG5FQXdPZ3c3dFV0N0xndUdrTl9lY0xKZUJsNmY4LS1BYndDNENRZC0?oc=5"
+      "title": "National Stock Exchange of India (NSE) | History, Trading, Indexes, & Facts",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KUk1mZDI3ZXVkVkYtc3RGMHJKeUIwTENiOGNtWWtYRGVrMDM3NEtjS2pWX1FRV01OU2xjeVkwY3FNRDRac3ZjandwaFMtTF9RRUF3blQxZHdGc00zMXpUMV9zY0Z3TmsxMFU1U1hzT253aFU?oc=5"
     },
     {
       "title": "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
@@ -10622,34 +10622,34 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ1ZsR0xMWFlwdDlsSWRnbkFpT1FyY3dxUWluMXpCUUtGTWxFU3Nzb0RSNGM0bGpxWm1BSlFhZW1VWGgtT0syOHBGa3RZbHF0c1kyOVRCZFBscFdKLUVYOEdiUU9vRno0dUV0THZGR1FCYnJwRVQyenFNb1IxbXpVWGNFcHdEWkpLcmttX0JsNUhCb0liWHRGcmwtb0VQZDFJVWxaZ0ZfMjA5Q24zWjY1WjYwVlAxXzRFdTM2cWc2YkN1N2_SAcoBQVVfeXFMUFdscEhSRmwtdWpPbGVfM3h1Zy00ZURQQUhqVVdSc3MwYWNsRFZCSHlwYmxteS1zTFBNX3J3U0pXNWs0a1NtQnoxV0lrYXVLRmZyZTVRbmhjcEZya01tLUk5UFhyWmhmM1lrZkFTcDJ0WXRxU0M1dzRDTFdMLU5KekItelhuajh2NzFza2VjWnpTcDBmUmYwMlZYVzRUdEt6ZERiVTk2QVNlRzRDNVN0OW1mdTlvbXpCQllUWlBPOFgxOGxQcGlpV055UQ?oc=5"
     },
     {
+      "title": "Indian benchmark shares post longest weekly losing run in 25 years",
+      "date": "2026-10-01",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2lpSGdlN0dhOTM3eUw3MlQtN183dHZydW95WXVWM2MyTEFaeTlvRUllR29aLWJxT3dvdVNmNlpzTGVldkpIMFNScVVhVEJ5TTU5TDhoVTZZWlpXbENCUHlKMWx3MmJ4bWkyU1E1OGF6Sk9YakxYcHRyM0tWdnlrX0NpQktmLU90VkRRVG5FQXdPZ3c3dFV0N0xndUdrTl9lY0xKZUJsNmY4LS1BYndDNENRZC0?oc=5"
+    },
+    {
       "title": "India's Nifty and Sensex diverge following launch of new auction mechanism",
       "date": "2026-08-03",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazBsLXlLazNKQ0tJV3JleVhBcV9JZktMbkR1WVB1allUaGcyZjUzdk5HeGRpNmx2REJ0ZEV0c0JOMGo5UkVoTEpEWGNpN1BNd0s0a2lMdGd5RkFuWFFNM0RDcEdEdGRpUGZVclU1QmtTRkR6YWNjclJkdmU0anNrejQ4RkpLeWFPVEtmSVJVcS0xcVZNNHc1UjZWMDQ0ZU5LRnRkSTNVdV83QQ?oc=5"
-    },
-    {
-      "title": "Stock market crash today: BSE Sensex ends over 850 points down, Nifty50 below 25,700; top reasons for fal",
-      "date": "2026-12-02",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5"
     }
   ],
   "sector_performance": {
-    "Infrastructure": NaN,
-    "Pharma": NaN,
-    "Others": NaN,
-    "Banking": NaN,
-    "Auto": NaN,
-    "Financial Services": NaN,
-    "Energy": NaN,
-    "IT": NaN,
-    "Metals": NaN,
-    "FMCG": NaN
+    "Infrastructure": -0.69,
+    "Pharma": 0.24,
+    "Others": 0.12,
+    "Banking": -0.8,
+    "Auto": -0.25,
+    "Financial Services": -0.53,
+    "Energy": -0.58,
+    "IT": -0.39,
+    "Metals": -0.49,
+    "FMCG": -0.2
   },
   "summary": {
     "total": 50,
-    "buy": 0,
-    "hold": 44,
+    "buy": 26,
+    "hold": 18,
     "sell": 6,
-    "gainers": 0,
-    "losers": 0
+    "gainers": 15,
+    "losers": 35
   }
 }
